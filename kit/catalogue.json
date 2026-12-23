@@ -1,0 +1,1625 @@
+{
+  "professions": [
+    {
+      "name": "Sales executive",
+      "icon": "chart",
+      "color": "blue",
+      "keys": "sales representative account executive prospecting salesperson sales manager b2b",
+      "industry": "SaaS",
+      "skills": [
+        {
+          "name": "Lead research",
+          "type": "research",
+          "input": "public company notes and product brief",
+          "task": "Identify three plausible customer needs. Pair each with a discovery question and label hypotheses.",
+          "example": "A retailer is opening six branches. We offer staff scheduling.",
+          "role": 0
+        },
+        {
+          "name": "Cold outreach",
+          "type": "write",
+          "input": "prospect context and one verified benefit",
+          "task": "Draft a 70-word introduction with a specific opening, a useful offer and one low-pressure question.",
+          "example": "The buyer runs three stores. Our tool brings schedules together.",
+          "role": 0
+        },
+        {
+          "name": "Client follow-ups",
+          "type": "mail",
+          "input": "last conversation and next action",
+          "task": "Write a short recap and two follow-ups, each adding a new reason to reply. Leave dates unconfirmed unless agreed.",
+          "example": "Demo complete. Buyer requested a sample report before Friday.",
+          "role": 0
+        },
+        {
+          "name": "Pipeline review",
+          "type": "data",
+          "input": "anonymous deal stages, values and last activity",
+          "task": "Rank stalled deals by time since contact. Show a next action and total value by stage without projecting wins.",
+          "example": "A, demo, ₹9000, 12 days. B, trial, ₹4200, 2 days.",
+          "role": 0
+        }
+      ],
+      "id": 0
+    },
+    {
+      "name": "HR executive",
+      "icon": "people",
+      "color": "violet",
+      "keys": "human resources hr manager hrbp personnel people operations",
+      "industry": "Manufacturing",
+      "skills": [
+        {
+          "name": "Job descriptions",
+          "type": "write",
+          "input": "role, duties and essential experience",
+          "task": "Write an inclusive job description with outcomes, required qualifications and a separate preferred list.",
+          "example": "Shift lead, train new hires, coordinate handovers.",
+          "role": 1
+        },
+        {
+          "name": "Employee onboarding",
+          "type": "plan",
+          "input": "start date and list of teams",
+          "task": "Build a first-week checklist with owners, dependencies and a Friday check-in.",
+          "example": "New analyst starts Monday. IT needs two days for access.",
+          "role": 1
+        },
+        {
+          "name": "Policy questions",
+          "type": "research",
+          "input": "approved public policy excerpt",
+          "task": "Answer in plain language with the supporting clause for each claim. Escalate ambiguities to HR.",
+          "example": "Clause 3 says leave requests require five days’ notice.",
+          "role": 1
+        },
+        {
+          "name": "Feedback themes",
+          "type": "data",
+          "input": "anonymous survey themes and counts",
+          "task": "Group recurring themes with exact counts. Flag gaps, avoid identifying individuals and propose discussion questions.",
+          "example": "Training 12, communication 9, equipment 3.",
+          "role": 1
+        }
+      ],
+      "id": 1
+    },
+    {
+      "name": "Digital marketer",
+      "icon": "megaphone",
+      "color": "orange",
+      "keys": "marketing seo campaign advertising ads growth performance marketing",
+      "industry": "Retail",
+      "skills": [
+        {
+          "name": "Campaign briefs",
+          "type": "plan",
+          "input": "audience, goal and channel",
+          "task": "Build a one-week campaign with a clear message, channel choices and a measurement plan using organic reach.",
+          "example": "Local cafe wants weekday visits through Instagram.",
+          "role": 2
+        },
+        {
+          "name": "SEO outlines",
+          "type": "research",
+          "input": "topic and customer questions",
+          "task": "Map search intent to a title, headings and FAQ. Do not invent keyword volumes.",
+          "example": "Home gardening. How much sunlight do herbs need?",
+          "role": 2
+        },
+        {
+          "name": "Ad copy",
+          "type": "write",
+          "input": "product facts and target audience",
+          "task": "Write three distinct headlines and two short calls to action with no unsupported claims.",
+          "example": "Reusable bottles, commuters, leak-tested lid.",
+          "role": 2
+        },
+        {
+          "name": "Campaign reporting",
+          "type": "data",
+          "input": "channel-level spend, clicks and enquiries",
+          "task": "Calculate cost per enquiry and conversion rates, flag zero denominators and suggest one controlled test.",
+          "example": "Search ₹900, 80 clicks, 6 enquiries. Social ₹600, 90 clicks, 3 enquiries.",
+          "role": 2
+        }
+      ],
+      "id": 2
+    },
+    {
+      "name": "Software developer",
+      "icon": "code",
+      "color": "teal",
+      "keys": "programmer engineer coding developer devops web it technology",
+      "industry": "Software",
+      "skills": [
+        {
+          "name": "Debugging",
+          "type": "code",
+          "input": "minimal reproducible example and expected result",
+          "task": "Explain the failure, propose a small fix and give a regression test. Separate observations from guesses.",
+          "example": "JavaScript function total(xs) returns xs.reduce((a,b)=>a+b). Empty arrays should return 0.",
+          "role": 3
+        },
+        {
+          "name": "Test design",
+          "type": "code",
+          "input": "function contract and edge conditions",
+          "task": "Create a table of normal, boundary and invalid cases with expected outputs, then draft unit tests.",
+          "example": "A booking accepts 1 to 6 guests, integers only.",
+          "role": 3
+        },
+        {
+          "name": "Code documentation",
+          "type": "write",
+          "input": "public function signature and examples",
+          "task": "Write a README section with inputs, outputs, one runnable example and known limits.",
+          "example": "slugify(text) lowercases and replaces spaces with hyphens.",
+          "role": 3
+        },
+        {
+          "name": "Sprint breakdown",
+          "type": "plan",
+          "input": "feature request and dependencies",
+          "task": "Split into small implementation tickets with acceptance tests and a sensible build order.",
+          "example": "Add a saved filter to an existing item list.",
+          "role": 3
+        }
+      ],
+      "id": 3
+    },
+    {
+      "name": "Content creator",
+      "icon": "video",
+      "color": "pink",
+      "keys": "youtuber instagram influencer reels podcast content creation writer",
+      "industry": "Media",
+      "skills": [
+        {
+          "name": "Short video scripts",
+          "type": "creative",
+          "input": "topic, length and verified facts",
+          "task": "Write a spoken hook, timed narration, shot list and closing question. Fit the stated duration.",
+          "example": "A 30-second clip on organising a small desk using two trays.",
+          "role": 4
+        },
+        {
+          "name": "Content calendar",
+          "type": "plan",
+          "input": "audience, themes and posting frequency",
+          "task": "Create a week of distinct angles, formats and production tasks. Avoid repeating the same opening.",
+          "example": "New parents, three posts about organising family photos.",
+          "role": 4
+        },
+        {
+          "name": "Fact checking",
+          "type": "research",
+          "input": "script claims and source extracts",
+          "task": "Map each claim to supporting text. Mark unsupported statements and suggest a safer rewrite.",
+          "example": "Draft says all tutorials are free. Source says two free lessons.",
+          "role": 4
+        },
+        {
+          "name": "Caption writing",
+          "type": "write",
+          "input": "video summary and desired audience response",
+          "task": "Draft three concise captions with different openings, an accessible description and a relevant question.",
+          "example": "A sunrise time-lapse of Chennai. Ask for favourite viewpoints.",
+          "role": 4
+        }
+      ],
+      "id": 4
+    },
+    {
+      "name": "Business owner",
+      "icon": "case",
+      "color": "blue",
+      "keys": "founder ceo entrepreneur small business shop owner startup self employed",
+      "industry": "Local services",
+      "skills": [
+        {
+          "name": "90-day planning",
+          "type": "plan",
+          "input": "current bottleneck, goals and team size",
+          "task": "Create a 30, 60 and 90-day plan with one accountable role and one measurable outcome per phase.",
+          "example": "Two-person studio wants fewer late client handovers.",
+          "role": 5
+        },
+        {
+          "name": "Business review",
+          "type": "data",
+          "input": "anonymous monthly sales and expense totals",
+          "task": "Compare revenue and expense trends, compute the differences and list questions before decisions.",
+          "example": "May revenue 100, expenses 80. June revenue 115, expenses 92.",
+          "role": 5
+        },
+        {
+          "name": "Process documentation",
+          "type": "write",
+          "input": "rough process notes",
+          "task": "Draft a numbered operating procedure with prerequisites, quality checks, exceptions and handoff.",
+          "example": "New order arrives, verify stock, pack, confirm delivery.",
+          "role": 5
+        },
+        {
+          "name": "Customer feedback",
+          "type": "mail",
+          "input": "anonymous feedback and policy boundaries",
+          "task": "Draft a considerate reply and a separate internal action list without promising unauthorised compensation.",
+          "example": "A delivery was late. The team can check tracking.",
+          "role": 5
+        }
+      ],
+      "id": 5
+    },
+    {
+      "name": "Teacher",
+      "icon": "book",
+      "color": "teal",
+      "keys": "teaching professor tutor school lecturer trainer education",
+      "industry": "Education",
+      "skills": [
+        {
+          "name": "Lesson plans",
+          "type": "plan",
+          "input": "grade, topic and lesson length",
+          "task": "Design an opening question, guided practice, independent activity and exit ticket with timings.",
+          "example": "Grade 6, fractions, 40 minutes.",
+          "role": 6
+        },
+        {
+          "name": "Quiz creation",
+          "type": "research",
+          "input": "approved lesson text and grade",
+          "task": "Write five source-grounded questions from recall to application. Include a separate answer key and evidence.",
+          "example": "A triangle has three sides. An equilateral triangle has equal sides.",
+          "role": 6
+        },
+        {
+          "name": "Worksheets",
+          "type": "write",
+          "input": "learning goal and example problem",
+          "task": "Produce a scaffolded worksheet with hints, three difficulty levels and model answers.",
+          "example": "Add fractions with the same denominator. Example 2/7 + 3/7.",
+          "role": 6
+        },
+        {
+          "name": "Classroom visuals",
+          "type": "creative",
+          "input": "topic and learner needs",
+          "task": "Describe a three-panel teaching visual with labels, alt text and teacher notes for each.",
+          "example": "Explain a seed growing into a plant for grade 3.",
+          "role": 6
+        }
+      ],
+      "id": 6
+    },
+    {
+      "name": "Student",
+      "icon": "cap",
+      "color": "violet",
+      "keys": "college university studying exams learner research scholar",
+      "industry": "Higher education",
+      "skills": [
+        {
+          "name": "Study schedule",
+          "type": "plan",
+          "input": "exam dates, topics and daily availability",
+          "task": "Create a realistic revision timetable with spaced reviews and rest breaks.",
+          "example": "Two weeks to maths exam, 45 minutes daily, algebra and geometry.",
+          "role": 7
+        },
+        {
+          "name": "Revision notes",
+          "type": "research",
+          "input": "lecture notes and learning objectives",
+          "task": "Summarise the core ideas, link each to the provided notes and mark anything unclear.",
+          "example": "Demand falls as price rises, other factors held constant.",
+          "role": 7
+        },
+        {
+          "name": "Practice questions",
+          "type": "write",
+          "input": "topic, example and difficulty",
+          "task": "Give three practice problems, then separate hints. Wait for my attempt before showing worked solutions.",
+          "example": "Beginner algebra, solve 2x+3=9.",
+          "role": 7
+        },
+        {
+          "name": "Research outline",
+          "type": "research",
+          "input": "assignment question and permitted reading list",
+          "task": "Build an outline with evidence requirements, unanswered questions and a citation checklist. Do not write the submission.",
+          "example": "Compare urban transport options using two assigned readings.",
+          "role": 7
+        }
+      ],
+      "id": 7
+    },
+    {
+      "name": "Doctor",
+      "icon": "medical",
+      "color": "rose",
+      "keys": "physician healthcare medical general practitioner hospital specialist",
+      "industry": "Healthcare",
+      "skills": [
+        {
+          "name": "Patient education",
+          "type": "write",
+          "input": "public approved information and reading level",
+          "task": "Translate approved material into plain language. Preserve cautions and flag every clinical statement for clinician review.",
+          "example": "Public clinic guide asks visitors to bring a medication list.",
+          "role": 8
+        },
+        {
+          "name": "Literature summaries",
+          "type": "research",
+          "input": "published abstract and research question",
+          "task": "Extract design, population, reported findings and limitations with exact references. Avoid treatment advice.",
+          "example": "Abstract describes a survey of 40 volunteers at one site.",
+          "role": 8
+        },
+        {
+          "name": "Clinic checklists",
+          "type": "plan",
+          "input": "non-clinical office routine",
+          "task": "Draft an administrative checklist with role assignments and a final sign-off.",
+          "example": "Check reception supplies and confirm waiting room signs.",
+          "role": 8
+        },
+        {
+          "name": "Public FAQs",
+          "type": "mail",
+          "input": "published clinic hours and procedures",
+          "task": "Draft a general administrative response with clear next steps. Route health questions to a clinician.",
+          "example": "Reception hours are 9 to 5. Walk-ins depend on capacity.",
+          "role": 8
+        }
+      ],
+      "id": 8
+    },
+    {
+      "name": "Accountant",
+      "icon": "calc",
+      "color": "orange",
+      "keys": "accounting bookkeeping bookkeeper accounts finance analyst cfo",
+      "industry": "Finance",
+      "skills": [
+        {
+          "name": "Reconciliation",
+          "type": "data",
+          "input": "fictional ledger lines and bank totals",
+          "task": "Match exact amounts and IDs, flag unmatched items and explain the arithmetic without posting entries.",
+          "example": "Ledger A 200, B 350. Bank A 200, B 305.",
+          "role": 9
+        },
+        {
+          "name": "Expense categorisation",
+          "type": "data",
+          "input": "sample expenses and category rules",
+          "task": "Return a category and rule reference per item. Place uncertain entries in a review queue.",
+          "example": "Paper 120, courier 60. Categories supplies and delivery.",
+          "role": 9
+        },
+        {
+          "name": "Monthly close",
+          "type": "plan",
+          "input": "reporting dates and dependencies",
+          "task": "Create an ordered close checklist with reviewer, dependency and evidence columns.",
+          "example": "Bank statement on day 1, review on day 3.",
+          "role": 9
+        },
+        {
+          "name": "Variance notes",
+          "type": "write",
+          "input": "fictional budget and actual totals",
+          "task": "Explain differences in plain language, separate verified reasons from open questions and show calculations.",
+          "example": "Budget 1000, actual 1150, no reason recorded.",
+          "role": 9
+        }
+      ],
+      "id": 9
+    },
+    {
+      "name": "Business development manager",
+      "icon": "target",
+      "color": "violet",
+      "keys": "bdm bde sales manager enterprise sales partnerships business development representative",
+      "industry": "HR software",
+      "skills": [
+        {
+          "name": "Account research",
+          "type": "research",
+          "input": "public company information and offering",
+          "task": "Build a one-page account brief with facts, possible needs, buying roles and discovery questions.",
+          "example": "A manufacturer runs three shifts. We offer attendance software.",
+          "role": 10
+        },
+        {
+          "name": "Proposal drafting",
+          "type": "write",
+          "input": "scope, agreed deliverables and exclusions",
+          "task": "Draft an executive summary, deliverables, assumptions and unconfirmed items. Never invent pricing.",
+          "example": "One payroll pilot for two sites. Migration excluded.",
+          "role": 10
+        },
+        {
+          "name": "Objection handling",
+          "type": "mail",
+          "input": "buyer concern and verified product capabilities",
+          "task": "Create an empathetic response, two discovery questions and a low-risk next step.",
+          "example": "Buyer fears disruption. A sandbox demo is available.",
+          "role": 10
+        },
+        {
+          "name": "Demo preparation",
+          "type": "plan",
+          "input": "buyer roles, goals and available time",
+          "task": "Write a timed demo agenda with discovery questions, proof points and a next-step checkpoint.",
+          "example": "20 minutes with an HR head to discuss attendance reporting.",
+          "role": 10
+        }
+      ],
+      "id": 10
+    },
+    {
+      "name": "Recruiter",
+      "icon": "search",
+      "color": "blue",
+      "keys": "recruitment talent acquisition hiring staffing",
+      "industry": "Staffing",
+      "skills": [
+        {
+          "name": "Interview guides",
+          "type": "write",
+          "input": "role and job-relevant competencies",
+          "task": "Write standard behavioural questions, neutral follow-ups and evidence anchors for human interviewers.",
+          "example": "Support associate needs to explain policies clearly.",
+          "role": 11
+        },
+        {
+          "name": "Hiring coordination",
+          "type": "plan",
+          "input": "interview stages, durations and time zones",
+          "task": "Propose an interview timetable with breaks, time zones and unconfirmed slots clearly marked.",
+          "example": "Two 30-minute rounds on Thursday afternoon in IST.",
+          "role": 11
+        },
+        {
+          "name": "Candidate communication",
+          "type": "mail",
+          "input": "process stage and approved details",
+          "task": "Draft an inclusive status update with a clear timeline, contact and accommodation option.",
+          "example": "Next round is a group presentation, date pending.",
+          "role": 11
+        },
+        {
+          "name": "Role requirements",
+          "type": "research",
+          "input": "approved role brief and team objectives",
+          "task": "Separate necessary skills from preferences and list ambiguities to resolve. Do not evaluate people.",
+          "example": "Role involves SQL queries. Python is useful but optional.",
+          "role": 11
+        }
+      ],
+      "id": 11
+    },
+    {
+      "name": "Social media manager",
+      "icon": "chat",
+      "color": "pink",
+      "keys": "social media community instagram linkedin manager",
+      "industry": "Media",
+      "skills": [
+        {
+          "name": "Post scheduling",
+          "type": "plan",
+          "input": "platforms, cadence and campaign goals",
+          "task": "Create a weekly posting and production schedule including review deadlines and content variety.",
+          "example": "Two LinkedIn texts and three Instagram reels on office productivity.",
+          "role": 12
+        },
+        {
+          "name": "Reel ideas",
+          "type": "creative",
+          "input": "topic and audience",
+          "task": "Pitch five distinct vertical video concepts with opening visual, spoken hook and closing interaction.",
+          "example": "Show students how to organise a backpack.",
+          "role": 12
+        },
+        {
+          "name": "Comment replies",
+          "type": "mail",
+          "input": "anonymous comments and moderation rules",
+          "task": "Draft brief replies in brand voice, highlighting any messages requiring human escalation.",
+          "example": "Comment asks when the next workshop opens.",
+          "role": 12
+        },
+        {
+          "name": "Engagement analysis",
+          "type": "data",
+          "input": "post-level reach and interactions",
+          "task": "Calculate interactions divided by reach and compare formats. Flag low sample sizes.",
+          "example": "Carousel 400 reach, 36 interactions. Video 210 reach, 22 interactions.",
+          "role": 12
+        }
+      ],
+      "id": 12
+    },
+    {
+      "name": "Graphic designer",
+      "icon": "pen",
+      "color": "orange",
+      "keys": "design graphic brand visual ux ui designer illustrator",
+      "industry": "Design",
+      "skills": [
+        {
+          "name": "Creative briefs",
+          "type": "creative",
+          "input": "client goals and visual constraints",
+          "task": "Propose three design directions with hierarchy, contrast, layout and rationale.",
+          "example": "A blue and white identity for a local library.",
+          "role": 13
+        },
+        {
+          "name": "Brand guidelines",
+          "type": "write",
+          "input": "approved typography, colours and examples",
+          "task": "Draft voice, spacing, logo usage and accessibility guidelines. Identify missing specifications.",
+          "example": "Use dark navy headings and a cream background.",
+          "role": 13
+        },
+        {
+          "name": "Design critique",
+          "type": "research",
+          "input": "design description and requirements",
+          "task": "Compare each requirement to the described design. Suggest prioritised improvements and checks.",
+          "example": "A mobile flyer has dense copy. Priority is event registration.",
+          "role": 13
+        },
+        {
+          "name": "Asset handoff",
+          "type": "plan",
+          "input": "deliverables and target platforms",
+          "task": "Build an export checklist with dimensions to verify, filenames, formats and approval steps.",
+          "example": "Web logo, print poster, Instagram story.",
+          "role": 13
+        }
+      ],
+      "id": 13
+    },
+    {
+      "name": "Video editor",
+      "icon": "film",
+      "color": "blue",
+      "keys": "editing videographer filmmaking film",
+      "industry": "Production",
+      "skills": [
+        {
+          "name": "Rough cut planning",
+          "type": "creative",
+          "input": "timestamped transcript and duration",
+          "task": "Create an edit decision list with in and out times and reasons. Preserve meaning and flag missing footage.",
+          "example": "0–5 intro, 5–20 demo, 20–30 recap. Target 20 seconds.",
+          "role": 14
+        },
+        {
+          "name": "Subtitle cleanup",
+          "type": "write",
+          "input": "time-coded transcript",
+          "task": "Fix punctuation and suggest readable line breaks while preserving timings, names and meaning.",
+          "example": "00:00:01 to 00:00:04 welcome to the workshop",
+          "role": 14
+        },
+        {
+          "name": "Shot lists",
+          "type": "plan",
+          "input": "script and available locations",
+          "task": "Group required shots by location with framing, action, props and continuity notes.",
+          "example": "A cook prepares tea in a home kitchen.",
+          "role": 14
+        },
+        {
+          "name": "Audio review",
+          "type": "creative",
+          "input": "time-coded sound notes and platform",
+          "task": "Create an audio cleanup checklist by time range. Flag clipping and music rights questions for review.",
+          "example": "Wind at 0:10, dialogue starts at 0:15, music source unknown.",
+          "role": 14
+        }
+      ],
+      "id": 14
+    },
+    {
+      "name": "Data analyst",
+      "icon": "chart",
+      "color": "teal",
+      "keys": "analytics data science scientist bi sql power bi mis",
+      "industry": "Analytics",
+      "skills": [
+        {
+          "name": "Data cleaning",
+          "type": "data",
+          "input": "sample columns, values and rules",
+          "task": "Profile nulls, duplicates and inconsistent formats. Give reversible cleaning steps with validation checks.",
+          "example": "Order IDs 001, 001, 003. Dates use two formats.",
+          "role": 15
+        },
+        {
+          "name": "Query drafting",
+          "type": "code",
+          "input": "fictional schema and question",
+          "task": "Draft a read-only SQL query, explain joins and provide a small expected result for a test fixture.",
+          "example": "orders(id, region, total). Find total sales by region.",
+          "role": 15
+        },
+        {
+          "name": "Dashboard planning",
+          "type": "plan",
+          "input": "audience, decisions and available fields",
+          "task": "Specify metric definitions, filters, chart types and refresh checks for a one-page dashboard.",
+          "example": "Managers need weekly ticket counts and resolution times.",
+          "role": 15
+        },
+        {
+          "name": "Insight reporting",
+          "type": "write",
+          "input": "verified summary statistics and caveats",
+          "task": "Write three decision-relevant observations and list limitations. Avoid causal claims.",
+          "example": "Weekly orders rose from 100 to 115 during a promotion.",
+          "role": 15
+        }
+      ],
+      "id": 15
+    },
+    {
+      "name": "Business analyst",
+      "icon": "case",
+      "color": "blue",
+      "keys": "requirements product analyst systems analyst ba",
+      "industry": "Technology",
+      "skills": [
+        {
+          "name": "Requirements briefs",
+          "type": "write",
+          "input": "stakeholder notes and business goal",
+          "task": "Draft a requirements document with scope, dependencies, acceptance tests and open questions.",
+          "example": "Users want invoices filtered by date and status.",
+          "role": 16
+        },
+        {
+          "name": "User stories",
+          "type": "plan",
+          "input": "requested feature and personas",
+          "task": "Split into user stories with Given-When-Then criteria and exception cases.",
+          "example": "An admin needs to export a monthly report.",
+          "role": 16
+        },
+        {
+          "name": "Process mapping",
+          "type": "creative",
+          "input": "current steps and handoffs",
+          "task": "Return ordered nodes, decisions, loops and bottlenecks for a swimlane diagram.",
+          "example": "Sales submits a request. Finance approves or sends it back.",
+          "role": 16
+        },
+        {
+          "name": "Gap analysis",
+          "type": "research",
+          "input": "current and target process descriptions",
+          "task": "Map differences to business impact, supporting evidence, dependencies and an unanswered question.",
+          "example": "Current reports are weekly. Target is daily.",
+          "role": 16
+        }
+      ],
+      "id": 16
+    },
+    {
+      "name": "Project manager",
+      "icon": "list",
+      "color": "violet",
+      "keys": "project management scrum product manager pmo operations manager",
+      "industry": "Operations",
+      "skills": [
+        {
+          "name": "Meeting minutes",
+          "type": "write",
+          "input": "anonymous meeting notes",
+          "task": "Extract decisions, owners, deadlines and open questions. Leave unknown owners blank.",
+          "example": "Design approved. QA team to test by Friday.",
+          "role": 17
+        },
+        {
+          "name": "Milestone planning",
+          "type": "plan",
+          "input": "project scope, deadline and dependencies",
+          "task": "Order milestones, note critical dependencies and propose checkpoints for late delivery.",
+          "example": "Four weeks to launch. Testing must follow design approval.",
+          "role": 17
+        },
+        {
+          "name": "Risk register",
+          "type": "data",
+          "input": "observed project risks and evidence",
+          "task": "Group risks by exposure with a rationale, owner to confirm and early warning sign.",
+          "example": "Vendor has not confirmed delivery. Test window is three days.",
+          "role": 17
+        },
+        {
+          "name": "Status updates",
+          "type": "mail",
+          "input": "completed work, blockers and next goals",
+          "task": "Write a concise stakeholder update with a clear decision request and no guessed dates.",
+          "example": "Prototype complete, waiting for procurement approval.",
+          "role": 17
+        }
+      ],
+      "id": 17
+    },
+    {
+      "name": "Chartered accountant",
+      "icon": "calc",
+      "color": "teal",
+      "keys": "ca audit taxation tax auditor",
+      "industry": "Professional services",
+      "skills": [
+        {
+          "name": "Circular summaries",
+          "type": "research",
+          "input": "public circular and applicable jurisdiction",
+          "task": "Summarise dates, scope and exceptions with exact clause references. Require professional verification.",
+          "example": "Fictional notice section 2 applies to entities filing after 1 May.",
+          "role": 18
+        },
+        {
+          "name": "Audit planning",
+          "type": "plan",
+          "input": "sample process and audit scope",
+          "task": "Prepare a test checklist with objective, evidence request and reviewer fields.",
+          "example": "Review fictional purchase approval records for one month.",
+          "role": 18
+        },
+        {
+          "name": "Working papers",
+          "type": "data",
+          "input": "fictional sample values and tolerance",
+          "task": "List arithmetic exceptions, show computations and preserve a review trail without issuing an opinion.",
+          "example": "Limit 500. Samples 430, 501, 620.",
+          "role": 18
+        },
+        {
+          "name": "Client requests",
+          "type": "mail",
+          "input": "approved list of missing documents",
+          "task": "Draft a neutral request with due dates and instructions to use the approved secure portal.",
+          "example": "Missing signed inventory summary, due Tuesday.",
+          "role": 18
+        }
+      ],
+      "id": 18
+    },
+    {
+      "name": "Lawyer",
+      "icon": "scale",
+      "color": "orange",
+      "keys": "advocate attorney legal counsel law paralegal",
+      "industry": "Legal services",
+      "skills": [
+        {
+          "name": "Case summaries",
+          "type": "research",
+          "input": "public judgment extract and jurisdiction",
+          "task": "Distinguish facts, issue, holding and reasoning with paragraph references. Never invent case citations.",
+          "example": "Fictional paragraph 3 states notice was sent on Monday.",
+          "role": 19
+        },
+        {
+          "name": "Clause comparison",
+          "type": "data",
+          "input": "two public model clauses",
+          "task": "Produce a side-by-side comparison of changes, ambiguities and questions for counsel.",
+          "example": "A says 30 days’ notice. B says 30 business days.",
+          "role": 19
+        },
+        {
+          "name": "Document checklist",
+          "type": "plan",
+          "input": "public procedure and required documents",
+          "task": "Extract each document, dependency and stated date with the supporting section. Flag missing dates.",
+          "example": "Example policy requires a form before a review.",
+          "role": 19
+        },
+        {
+          "name": "Plain-language drafting",
+          "type": "write",
+          "input": "public template text and intended reader",
+          "task": "Rewrite for clarity while preserving defined terms. Highlight potential changes in meaning for legal review.",
+          "example": "The applicant shall furnish a copy upon request.",
+          "role": 19
+        }
+      ],
+      "id": 19
+    },
+    {
+      "name": "Dentist & clinic owner",
+      "icon": "tooth",
+      "color": "teal",
+      "keys": "dental doctor clinic owner hospital administrator orthodontist",
+      "industry": "Dental care",
+      "skills": [
+        {
+          "name": "Appointment reminders",
+          "type": "mail",
+          "input": "generic visit type and public contact channel",
+          "task": "Write an opt-in reminder template and rescheduling option. Use placeholders only and omit medical details.",
+          "example": "Appointment at [time]. Reschedule through [clinic number].",
+          "role": 20
+        },
+        {
+          "name": "Front desk procedures",
+          "type": "plan",
+          "input": "reception steps and roles",
+          "task": "Draft an opening-to-closing administrative checklist with privacy checks and exception handoffs.",
+          "example": "Check reception desk, verify signage, close registers.",
+          "role": 20
+        },
+        {
+          "name": "Clinic content",
+          "type": "creative",
+          "input": "approved public topic and format",
+          "task": "Outline an educational carousel with simple captions and suggested visuals. Flag medical claims for review.",
+          "example": "Explain what to bring to a first appointment.",
+          "role": 20
+        },
+        {
+          "name": "Appointment trends",
+          "type": "data",
+          "input": "fictional weekly booking and attendance totals",
+          "task": "Calculate attendance and missed-visit rates with denominators and suggest a process experiment.",
+          "example": "Week 1 booked 40, attended 32. Week 2 booked 50, attended 44.",
+          "role": 20
+        }
+      ],
+      "id": 20
+    },
+    {
+      "name": "Real estate agent",
+      "icon": "home",
+      "color": "blue",
+      "keys": "property broker realtor real estate construction",
+      "industry": "Property",
+      "skills": [
+        {
+          "name": "Listing copy",
+          "type": "write",
+          "input": "verified property details",
+          "task": "Write a factual listing, flag missing measurements and avoid discriminatory or exaggerated language.",
+          "example": "Two bedrooms, 900 square feet, covered parking.",
+          "role": 21
+        },
+        {
+          "name": "Enquiry replies",
+          "type": "mail",
+          "input": "property facts and anonymous enquiry",
+          "task": "Answer the stated question and ask about viewing availability without inventing offers.",
+          "example": "Visitor requests Saturday. Viewing hours are 10 to 4.",
+          "role": 21
+        },
+        {
+          "name": "Viewing schedules",
+          "type": "plan",
+          "input": "available slots and travel times",
+          "task": "Propose a route with buffer times, listing conflicts and unconfirmed visits.",
+          "example": "Three viewings of 30 minutes each with 20 minutes of travel.",
+          "role": 21
+        },
+        {
+          "name": "Property comparison",
+          "type": "data",
+          "input": "listing facts and stated criteria",
+          "task": "Build a comparable table using consistent units. Highlight unknowns without predicting returns.",
+          "example": "A 900 sq ft with parking. B 1100 sq ft, parking unknown.",
+          "role": 21
+        }
+      ],
+      "id": 21
+    },
+    {
+      "name": "Customer support",
+      "icon": "headset",
+      "color": "pink",
+      "keys": "customer success service helpdesk call centre support specialist",
+      "industry": "Customer service",
+      "skills": [
+        {
+          "name": "Ticket replies",
+          "type": "mail",
+          "input": "anonymised issue and approved policy",
+          "task": "Draft an empathetic reply with a verified next step and escalation path.",
+          "example": "An order is late. Tracking is available after dispatch.",
+          "role": 22
+        },
+        {
+          "name": "FAQ creation",
+          "type": "write",
+          "input": "resolved examples and process notes",
+          "task": "Turn repeat questions into a searchable FAQ with steps and escalation criteria.",
+          "example": "Customers ask how to change their preferred language.",
+          "role": 22
+        },
+        {
+          "name": "Issue analysis",
+          "type": "data",
+          "input": "ticket categories and weekly counts",
+          "task": "Compare category shares, identify the largest change and propose investigation questions.",
+          "example": "Login 20 then 35. Billing 15 then 12.",
+          "role": 22
+        },
+        {
+          "name": "Knowledge lookup",
+          "type": "research",
+          "input": "approved support article and customer question",
+          "task": "Answer using only the article, quote the relevant section and flag unresolved issues.",
+          "example": "Policy allows delivery address edits before dispatch.",
+          "role": 22
+        }
+      ],
+      "id": 22
+    },
+    {
+      "name": "Management consultant",
+      "icon": "target",
+      "color": "violet",
+      "keys": "consulting advisor strategy business consultant",
+      "industry": "Consulting",
+      "skills": [
+        {
+          "name": "Business audits",
+          "type": "research",
+          "input": "process notes and evidence",
+          "task": "Identify bottlenecks with evidence, assumptions, impact and validation questions.",
+          "example": "Three departments re-enter the same order details.",
+          "role": 23
+        },
+        {
+          "name": "Strategy roadmaps",
+          "type": "plan",
+          "input": "goals, constraints and current operations",
+          "task": "Build a 90-day sequence of experiments with owners, success measures and stop conditions.",
+          "example": "Small clinic wants to reduce front desk waiting time.",
+          "role": 23
+        },
+        {
+          "name": "Client presentations",
+          "type": "creative",
+          "input": "approved findings and decision sought",
+          "task": "Outline a six-slide narrative with a message, visual, evidence and speaker notes per slide.",
+          "example": "Two approval steps overlap. Seek agreement for a trial.",
+          "role": 23
+        },
+        {
+          "name": "Opportunity sizing",
+          "type": "data",
+          "input": "fictional volumes, durations and costs",
+          "task": "Estimate a low and high scenario showing units, assumptions and sensitivities. Avoid guaranteed savings.",
+          "example": "200 tasks a month, 3 to 5 minutes potentially saved per task.",
+          "role": 23
+        }
+      ],
+      "id": 23
+    },
+    {
+      "name": "E-commerce seller",
+      "icon": "bag",
+      "color": "orange",
+      "keys": "online store ecommerce amazon shopify retail merchant",
+      "industry": "E-commerce",
+      "skills": [
+        {
+          "name": "Product listings",
+          "type": "write",
+          "input": "catalogue specifications and target use",
+          "task": "Create a searchable title, five factual benefits and a missing information checklist.",
+          "example": "Cotton tote, 12 litres, washable, blue.",
+          "role": 24
+        },
+        {
+          "name": "Review analysis",
+          "type": "data",
+          "input": "anonymous review tags and counts",
+          "task": "Rank recurring issues, separate frequency from severity and suggest one product test.",
+          "example": "Zipper 10 mentions, colour 5 mentions, packaging 2 mentions.",
+          "role": 24
+        },
+        {
+          "name": "Order updates",
+          "type": "mail",
+          "input": "confirmed order stage and policy",
+          "task": "Write a status template with placeholders and an approved help channel. Omit personal data.",
+          "example": "Order packed, tracking link due after dispatch.",
+          "role": 24
+        },
+        {
+          "name": "Product photography",
+          "type": "creative",
+          "input": "product dimensions and features",
+          "task": "Plan five honest product shots with props, lighting and visible scale cues.",
+          "example": "Ceramic cup, 300 ml, matte green finish.",
+          "role": 24
+        }
+      ],
+      "id": 24
+    }
+  ],
+  "tools": [
+    {
+      "name": "ChatGPT",
+      "type": "AI assistant",
+      "url": "https://chatgpt.com",
+      "use": "Turn a task brief into a draft or table.",
+      "steps": "Start a new chat and paste a skill with its fictional sample. Ask for one revision and verify the facts.",
+      "limit": "Messages, file analysis and images have limits.",
+      "alt": "Gemini"
+    },
+    {
+      "name": "Gemini",
+      "type": "AI assistant",
+      "url": "https://gemini.google.com",
+      "use": "Draft, plan and create reusable Gems.",
+      "steps": "Sign in with an eligible Google account. Try the sample prompt in a chat, then save the instructions as a Gem on desktop.",
+      "limit": "Model limits vary. App access is optional.",
+      "alt": "ChatGPT"
+    },
+    {
+      "name": "NotebookLM",
+      "type": "AI research",
+      "url": "https://notebooklm.google.com",
+      "use": "Ask questions grounded in your reference material.",
+      "steps": "Create a notebook and add a public document. Ask for a summary and open each citation in the source.",
+      "limit": "Source, query and media limits apply. May be called Gemini Notebook.",
+      "alt": "Gemini"
+    },
+    {
+      "name": "GitHub Copilot",
+      "type": "AI coding",
+      "url": "https://github.com/features/copilot/plans",
+      "use": "Draft code and tests in an editor.",
+      "steps": "Choose Copilot Free with your GitHub account. Enable Copilot in VS Code, open a scratch project and review a suggestion before accepting.",
+      "limit": "Limited agent and completion usage. Skip paid trials.",
+      "alt": "ChatGPT"
+    },
+    {
+      "name": "Claude",
+      "type": "AI assistant",
+      "url": "https://claude.ai",
+      "use": "Revise longer drafts and structure documents.",
+      "steps": "Start a free chat. Paste a short, public extract and ask for an outline with gaps flagged.",
+      "limit": "Usage depends on demand and context length.",
+      "alt": "ChatGPT"
+    },
+    {
+      "name": "Perplexity",
+      "type": "AI research",
+      "url": "https://www.perplexity.ai",
+      "use": "Find public sources for a research question.",
+      "steps": "Ask a narrow question with a date and location. Open the cited primary pages and check their dates.",
+      "limit": "Advanced searches are limited.",
+      "alt": "Gemini"
+    },
+    {
+      "name": "Ollama",
+      "type": "Local AI",
+      "url": "https://ollama.com/download",
+      "use": "Run a compatible language model on your own computer.",
+      "steps": "Install the desktop application. Pick a small local model allowed by your organisation and its licence, download it, then disconnect and test with a fictional prompt. Avoid cloud models.",
+      "limit": "Needs compatible hardware, storage and a model download.",
+      "alt": "LibreOffice"
+    },
+    {
+      "name": "whisper.cpp",
+      "type": "Local AI",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "use": "Transcribe permitted recordings locally.",
+      "steps": "Follow the repository quick start to build the CLI with CMake. Download a suitable model and test on its supplied sample before using an authorised recording.",
+      "limit": "Technical setup. Model files and CPU time required.",
+      "alt": "Audacity"
+    },
+    {
+      "name": "Canva",
+      "type": "Design",
+      "url": "https://www.canva.com",
+      "use": "Turn a brief into a social post or slide.",
+      "steps": "Choose a blank design and free assets. Add the approved copy, preview on mobile and export a PNG.",
+      "limit": "Premium assets and AI features may cost extra. Use only Free items.",
+      "alt": "GIMP"
+    },
+    {
+      "name": "Google Sheets",
+      "type": "Productivity",
+      "url": "https://sheets.google.com",
+      "use": "Track tasks or run the library formulas.",
+      "steps": "Create a blank sheet. Enter a recipe’s headers in row 1 and test with mock rows. Paste the formula into its specified cell.",
+      "limit": "Account and storage limits. No AI add-on required.",
+      "alt": "LibreOffice"
+    },
+    {
+      "name": "Google Docs",
+      "type": "Productivity",
+      "url": "https://docs.google.com",
+      "use": "Keep drafts and reusable instructions.",
+      "steps": "Create a private document. Add headings for inputs, prompt and reviewed result. Confirm sharing is restricted.",
+      "limit": "Google account storage applies.",
+      "alt": "LibreOffice"
+    },
+    {
+      "name": "Google Slides",
+      "type": "Design",
+      "url": "https://slides.google.com",
+      "use": "Build a presentation from an outline.",
+      "steps": "Start a blank presentation. Turn each main point into one slide and place supporting evidence in the notes.",
+      "limit": "Uses Google storage. Advanced recording features excluded.",
+      "alt": "LibreOffice"
+    },
+    {
+      "name": "Google Forms",
+      "type": "Productivity",
+      "url": "https://forms.google.com",
+      "use": "Collect structured requests.",
+      "steps": "Create a blank form with task and deadline fields. In Responses, select a spreadsheet destination and submit a fictional test.",
+      "limit": "Review sign-in, email collection and sharing settings.",
+      "alt": "Google Sheets"
+    },
+    {
+      "name": "Google Calendar",
+      "type": "Productivity",
+      "url": "https://calendar.google.com",
+      "use": "Protect time for recurring work.",
+      "steps": "Create a private event. Set a repeat interval, confirm the time zone and add a notification without guests.",
+      "limit": "Notifications depend on device settings.",
+      "alt": "Google Sheets"
+    },
+    {
+      "name": "Google Drive",
+      "type": "Productivity",
+      "url": "https://drive.google.com",
+      "use": "Organise approved reference material.",
+      "steps": "Create a restricted folder. Upload one public sample and inspect who has access before adding more.",
+      "limit": "Storage is shared across Google services.",
+      "alt": "LibreOffice"
+    },
+    {
+      "name": "Gmail",
+      "type": "Productivity",
+      "url": "https://mail.google.com",
+      "use": "Organise requests and draft replies.",
+      "steps": "Use a test email to create a label and a matching filter on desktop. Review matches before applying it. Avoid automatic forwarding.",
+      "limit": "Storage and sending limits apply.",
+      "alt": "Google Docs"
+    },
+    {
+      "name": "Google Apps Script",
+      "type": "Automation",
+      "url": "https://developers.google.com/apps-script",
+      "use": "Automate repeated spreadsheet operations.",
+      "steps": "From a test Sheet open Extensions › Apps Script. Follow the official spreadsheet quickstart, review scopes and run manually before adding a trigger.",
+      "limit": "Consumer quotas and admin policies apply.",
+      "alt": "Google Sheets"
+    },
+    {
+      "name": "Google Colab",
+      "type": "Development",
+      "url": "https://colab.research.google.com",
+      "use": "Explore sample data in Python.",
+      "steps": "Start a notebook on a free CPU runtime. Run a sample calculation, check its output and save your work before disconnecting.",
+      "limit": "Compute time varies. Runtimes can disconnect.",
+      "alt": "VS Code"
+    },
+    {
+      "name": "VS Code",
+      "type": "Development",
+      "url": "https://code.visualstudio.com",
+      "use": "Write, run and review code on desktop.",
+      "steps": "Install the editor. Open a local practice folder, select the required runtime and run a small test before adding extensions.",
+      "limit": "Some third-party extensions and runtimes have separate terms.",
+      "alt": "Google Colab"
+    },
+    {
+      "name": "OBS Studio",
+      "type": "Media",
+      "url": "https://obsproject.com",
+      "use": "Record tutorials and demos.",
+      "steps": "Install OBS. Add a window capture source, check the microphone meter and play back a short test recording.",
+      "limit": "Desktop hardware and disk space required.",
+      "alt": "Kdenlive"
+    },
+    {
+      "name": "Audacity",
+      "type": "Media",
+      "url": "https://www.audacityteam.org",
+      "use": "Record and edit voice tracks.",
+      "steps": "Install the desktop editor. Record a short test, trim pauses and export a WAV. Keep the original audio.",
+      "limit": "Optional third-party plugins excluded.",
+      "alt": "Kdenlive"
+    },
+    {
+      "name": "LibreOffice",
+      "type": "Productivity",
+      "url": "https://www.libreoffice.org",
+      "use": "Keep spreadsheets, slides and documents offline.",
+      "steps": "Install the desktop suite. Open Calc for a tracker or Writer for text, save locally and test with fictional content.",
+      "limit": "Desktop only. Check imported formula and document formatting.",
+      "alt": "Local text editor"
+    },
+    {
+      "name": "GIMP",
+      "type": "Design",
+      "url": "https://www.gimp.org",
+      "use": "Edit images locally.",
+      "steps": "Install the desktop version. Open a duplicate image, edit on a new layer and export a copy.",
+      "limit": "Manual editing. Keep a layered original.",
+      "alt": "Krita"
+    },
+    {
+      "name": "Inkscape",
+      "type": "Design",
+      "url": "https://inkscape.org",
+      "use": "Design scalable vector graphics.",
+      "steps": "Install the desktop app. Start a new document, draw shapes, save SVG and test a PNG export.",
+      "limit": "Manual editing on desktop.",
+      "alt": "Krita"
+    },
+    {
+      "name": "Kdenlive",
+      "type": "Media",
+      "url": "https://kdenlive.org",
+      "use": "Edit footage and subtitles locally.",
+      "steps": "Create a project matching your footage. Import clips, place them on the timeline and render a short test.",
+      "limit": "Rendering uses local hardware.",
+      "alt": "OBS Studio"
+    },
+    {
+      "name": "Zotero",
+      "type": "Research",
+      "url": "https://www.zotero.org",
+      "use": "Manage citations and reading lists.",
+      "steps": "Install Zotero. Create a collection, add a public article by identifier and verify its bibliographic data.",
+      "limit": "Local use is free. Online file sync has a quota.",
+      "alt": "LibreOffice"
+    },
+    {
+      "name": "Blender",
+      "type": "Design",
+      "url": "https://www.blender.org",
+      "use": "Build 3D scenes and product visuals.",
+      "steps": "Install the desktop app, open a sample, adjust the camera and render one still before animating.",
+      "limit": "Requires suitable graphics hardware.",
+      "alt": "Krita"
+    },
+    {
+      "name": "draw.io",
+      "type": "Design",
+      "url": "https://app.diagrams.net",
+      "use": "Map a process or system.",
+      "steps": "Choose Device storage, open a blank flowchart and connect your steps. Export the result as SVG.",
+      "limit": "Check where you save the diagram.",
+      "alt": "Excalidraw"
+    },
+    {
+      "name": "Krita",
+      "type": "Design",
+      "url": "https://krita.org/en/download/",
+      "use": "Sketch and storyboard offline.",
+      "steps": "Use the free desktop installer from the official site. Make one layer per panel and export a preview.",
+      "limit": "Some app stores charge. Use the desktop download.",
+      "alt": "GIMP"
+    },
+    {
+      "name": "Excalidraw",
+      "type": "Design",
+      "url": "https://excalidraw.com",
+      "use": "Sketch a workflow quickly.",
+      "steps": "Open a blank canvas. Map inputs, decisions and outputs. Export a local copy before closing.",
+      "limit": "Skip the paid Plus service. Browser storage can be cleared.",
+      "alt": "draw.io"
+    }
+  ],
+  "connectors": [
+    {
+      "name": "Gmail",
+      "type": "mail",
+      "access": "Individual threads and attachments",
+      "manual": "Paste the redacted message body without headers.",
+      "test": "Draft a reply with no recipient.",
+      "route": "Check Gemini"
+    },
+    {
+      "name": "Google Calendar",
+      "type": "plan",
+      "access": "Events, attendees and possibly edit rights",
+      "manual": "List anonymous time blocks with a time zone.",
+      "test": "Identify a free 30-minute block.",
+      "route": "Check Gemini"
+    },
+    {
+      "name": "Google Drive",
+      "type": "research",
+      "access": "Files, folders and shared items",
+      "manual": "Upload one permitted public document instead of a folder.",
+      "test": "Locate a phrase in a test document.",
+      "route": "Check Gemini"
+    },
+    {
+      "name": "Google Sheets",
+      "type": "data",
+      "access": "Cell values, formulas and potentially edits",
+      "manual": "Export only a sanitised tab as CSV.",
+      "test": "Recalculate the total for two sample rows.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Microsoft Outlook",
+      "type": "mail",
+      "access": "Mail, contacts and calendar items",
+      "manual": "Copy an anonymised message and manually enter availability.",
+      "test": "Write a three-line recap.",
+      "route": "Manual first"
+    },
+    {
+      "name": "OneDrive",
+      "type": "research",
+      "access": "Personal and shared files",
+      "manual": "Copy an authorised excerpt from one file.",
+      "test": "Find a test heading and summarise it.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Slack",
+      "type": "write",
+      "access": "Messages and accessible channels",
+      "manual": "Paste three fictional thread replies without names.",
+      "test": "Extract open actions without posting.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Microsoft Teams",
+      "type": "plan",
+      "access": "Meetings, chats and shared files",
+      "manual": "Type a short fictional meeting summary.",
+      "test": "Separate decisions from unresolved questions.",
+      "route": "Manual first"
+    },
+    {
+      "name": "GitHub",
+      "type": "code",
+      "access": "Repository content, issues and possible write permissions",
+      "manual": "Use a small public example without tokens or secrets.",
+      "test": "Suggest a unit test without modifying code.",
+      "route": "Check Copilot"
+    },
+    {
+      "name": "HubSpot",
+      "type": "data",
+      "access": "Deals, contact records and notes",
+      "manual": "Use deal stage, value and an anonymous ID only.",
+      "test": "Count opportunities by stage.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Salesforce",
+      "type": "data",
+      "access": "Accounts, opportunities and activities",
+      "manual": "Create a mock table of stage and days since contact.",
+      "test": "Identify opportunities overdue for review.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Notion",
+      "type": "write",
+      "access": "Selected pages and databases",
+      "manual": "Paste text from a public sample page.",
+      "test": "Turn a checklist into a short SOP.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Jira",
+      "type": "code",
+      "access": "Issues, project fields and comments",
+      "manual": "Paste a mock issue with acceptance criteria.",
+      "test": "Draft tests for the acceptance criteria.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Google Analytics",
+      "type": "data",
+      "access": "Traffic metrics and property identifiers",
+      "manual": "Use aggregated public demo counts by channel.",
+      "test": "Compare channel shares against totals.",
+      "route": "Manual first"
+    },
+    {
+      "name": "YouTube",
+      "type": "creative",
+      "access": "Video information, transcripts or account activity",
+      "manual": "Provide a public URL and permitted transcript excerpt.",
+      "test": "Suggest a new title based on the excerpt.",
+      "route": "Manual first"
+    },
+    {
+      "name": "WhatsApp Business",
+      "type": "mail",
+      "access": "Customer conversations, numbers and sending permissions",
+      "manual": "Write a fictional question. Copy the reviewed draft manually and respect consent.",
+      "test": "Create a reply template without sending it.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Google Docs",
+      "type": "write",
+      "access": "Document text, sharing context and comments",
+      "manual": "Copy only a public paragraph with its heading.",
+      "test": "Create a plain-language outline.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Dropbox",
+      "type": "research",
+      "access": "Files and folder metadata",
+      "manual": "Use a single permitted, redacted file.",
+      "test": "Compare headings in a short sample.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Trello",
+      "type": "plan",
+      "access": "Boards, cards and assignments",
+      "manual": "Type three fictional card titles and dates.",
+      "test": "Order the cards by urgency.",
+      "route": "Manual first"
+    },
+    {
+      "name": "Instagram",
+      "type": "creative",
+      "access": "Profile, published content and possibly messages",
+      "manual": "Provide anonymised reach and engagement totals only.",
+      "test": "Compare two sample posts.",
+      "route": "Manual first"
+    }
+  ],
+  "automations": [
+    {
+      "name": "Overdue follow-ups",
+      "type": "mail",
+      "headers": "Item,Due date,Status",
+      "row": "A,2025-02-14,Open",
+      "formula": "=IF(OR(A2=\"\",B2=\"\",C2=\"Done\"),\"\",IF(B2<TODAY(),\"Follow up\",\"Wait\"))",
+      "trigger": "The due date passes while the item stays open.",
+      "out": "Flags items that need attention today."
+    },
+    {
+      "name": "Reply reminders",
+      "type": "mail",
+      "headers": "Request,Received,Answered",
+      "row": "Sample,2025-04-10,No",
+      "formula": "=IF(OR(A2=\"\",B2=\"\",C2=\"Yes\"),\"\",IF(TODAY()-B2>=2,\"Review reply\",\"Pending\"))",
+      "trigger": "A message has waited two calendar days.",
+      "out": "Creates a review queue without sending messages."
+    },
+    {
+      "name": "Weekly deadlines",
+      "type": "plan",
+      "headers": "Task,Due,Owner",
+      "row": "Review,2025-01-01,Team",
+      "formula": "=IF(B2=\"\",\"\",IF(AND(B2>=TODAY(),B2<TODAY()+7),\"This week\",\"Outside window\"))",
+      "trigger": "The due date enters the next seven days.",
+      "out": "Labels tasks inside the rolling week."
+    },
+    {
+      "name": "Workload check",
+      "type": "plan",
+      "headers": "Task,Minutes available,Minutes needed",
+      "row": "Review,30,45",
+      "formula": "=IF(COUNT(B2:C2)<2,\"\",IF(C2>B2,\"Reschedule\",\"Fits\"))",
+      "trigger": "An estimate or time budget changes.",
+      "out": "Highlights overbooked tasks."
+    },
+    {
+      "name": "Draft approval",
+      "type": "write",
+      "headers": "Draft,Reviewed,Approved",
+      "row": "Sample,Yes,No",
+      "formula": "=IF(A2=\"\",\"\",IF(AND(B2=\"Yes\",C2=\"Yes\"),\"Ready\",\"Hold\"))",
+      "trigger": "A reviewer changes a Yes or No field.",
+      "out": "Holds each draft until both checks pass."
+    },
+    {
+      "name": "Copy length",
+      "type": "write",
+      "headers": "Draft,Text,Character limit",
+      "row": "Banner,Try a short sample,12",
+      "formula": "=IF(B2=\"\",\"\",IF(LEN(B2)>C2,\"Trim \"&(LEN(B2)-C2),\"Fits\"))",
+      "trigger": "New copy is pasted.",
+      "out": "Reports how many characters to remove."
+    },
+    {
+      "name": "Duplicate checks",
+      "type": "data",
+      "headers": "Record ID,Category,Value",
+      "row": "A1,Example,120",
+      "formula": "=IF(A2=\"\",\"\",IF(COUNTIF($A$2:A2,A2)>1,\"Duplicate\",\"First\"))",
+      "trigger": "An ID appears again.",
+      "out": "Marks duplicates without deleting records."
+    },
+    {
+      "name": "Variance monitor",
+      "type": "data",
+      "headers": "Item,Expected,Actual",
+      "row": "A,100,115",
+      "formula": "=IF(COUNT(B2:C2)<2,\"\",IF(B2=0,\"Review base\",TEXT((C2-B2)/B2,\"0.0%\")))",
+      "trigger": "Actual figures are updated.",
+      "out": "Calculates percentage variance and handles a zero base."
+    },
+    {
+      "name": "Missing evidence",
+      "type": "research",
+      "headers": "Claim,Source,Checked",
+      "row": "Claim A,,No",
+      "formula": "=IF(A2=\"\",\"\",IF(B2=\"\",\"Find source\",IF(C2=\"Yes\",\"Checked\",\"Verify\")))",
+      "trigger": "A claim or source is added.",
+      "out": "Labels claims with missing or unchecked evidence."
+    },
+    {
+      "name": "Reference refresh",
+      "type": "research",
+      "headers": "Reference,Last checked,Validity in days",
+      "row": "Manual,2025-01-01,30",
+      "formula": "=IF(OR(B2=\"\",C2=\"\"),\"\",IF(TODAY()>=B2+C2,\"Refresh\",\"Current\"))",
+      "trigger": "A review interval elapses.",
+      "out": "Queues older sources for rechecking."
+    },
+    {
+      "name": "Publishing queue",
+      "type": "creative",
+      "headers": "Asset,Publish date,Approved",
+      "row": "Reel,2025-01-01,Yes",
+      "formula": "=IF(OR(A2=\"\",B2=\"\"),\"\",IF(C2<>\"Yes\",\"Review\",IF(B2<=TODAY(),\"Publish manually\",\"Scheduled date ahead\")))",
+      "trigger": "An approved asset reaches its target date.",
+      "out": "Flags work ready for manual posting."
+    },
+    {
+      "name": "Production essentials",
+      "type": "creative",
+      "headers": "Asset,Copy ready,Visual ready",
+      "row": "Video,Yes,No",
+      "formula": "=IF(A2=\"\",\"\",IF(AND(B2=\"Yes\",C2=\"Yes\"),\"Preview\",\"In production\"))",
+      "trigger": "Copy or visual readiness changes.",
+      "out": "Identifies assets ready to preview."
+    },
+    {
+      "name": "Regression checks",
+      "type": "code",
+      "headers": "Case,Expected,Actual",
+      "row": "Empty list,0,1",
+      "formula": "=IF(A2=\"\",\"\",IF(C2=\"\",\"Run test\",IF(EXACT(B2,C2),\"Pass\",\"Investigate\")))",
+      "trigger": "A test output is entered.",
+      "out": "Compares exact text and flags mismatches."
+    },
+    {
+      "name": "Release gates",
+      "type": "code",
+      "headers": "Feature,Tests passed,Review passed",
+      "row": "Filter,Yes,No",
+      "formula": "=IF(A2=\"\",\"\",IF(AND(B2=\"Yes\",C2=\"Yes\"),\"Eligible\",\"Blocked\"))",
+      "trigger": "A test or review status changes.",
+      "out": "Reports readiness without deploying."
+    },
+    {
+      "name": "Time saved",
+      "type": "all",
+      "headers": "Task,Before minutes,After minutes",
+      "row": "Report,30,18",
+      "formula": "=IF(COUNT(B2:C2)<2,\"\",B2-C2)",
+      "trigger": "A measured duration is recorded.",
+      "out": "Shows the actual difference in minutes, including any extra time."
+    }
+  ]
+}

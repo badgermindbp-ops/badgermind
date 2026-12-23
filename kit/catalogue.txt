@@ -1,0 +1,1213 @@
+# Badger Mind AI Navigator reference
+
+This offline snapshot contains examples and manual alternatives. Confirm services, official eligibility and prices before recommending access. All examples are fictional.
+
+## Tools
+
+### ChatGPT
+Type — AI assistant
+Url — https://chatgpt.com
+Use — Turn a task brief into a draft or table.
+Steps — Start a new chat and paste a skill with its fictional sample. Ask for one revision and verify the facts.
+Limit — Messages, file analysis and images have limits.
+Alt — Gemini
+
+### Gemini
+Type — AI assistant
+Url — https://gemini.google.com
+Use — Draft, plan and create reusable Gems.
+Steps — Sign in with an eligible Google account. Try the sample prompt in a chat, then save the instructions as a Gem on desktop.
+Limit — Model limits vary. App access is optional.
+Alt — ChatGPT
+
+### NotebookLM
+Type — AI research
+Url — https://notebooklm.google.com
+Use — Ask questions grounded in your reference material.
+Steps — Create a notebook and add a public document. Ask for a summary and open each citation in the source.
+Limit — Source, query and media limits apply. May be called Gemini Notebook.
+Alt — Gemini
+
+### GitHub Copilot
+Type — AI coding
+Url — https://github.com/features/copilot/plans
+Use — Draft code and tests in an editor.
+Steps — Choose Copilot Free with your GitHub account. Enable Copilot in VS Code, open a scratch project and review a suggestion before accepting.
+Limit — Limited agent and completion usage. Skip paid trials.
+Alt — ChatGPT
+
+### Claude
+Type — AI assistant
+Url — https://claude.ai
+Use — Revise longer drafts and structure documents.
+Steps — Start a free chat. Paste a short, public extract and ask for an outline with gaps flagged.
+Limit — Usage depends on demand and context length.
+Alt — ChatGPT
+
+### Perplexity
+Type — AI research
+Url — https://www.perplexity.ai
+Use — Find public sources for a research question.
+Steps — Ask a narrow question with a date and location. Open the cited primary pages and check their dates.
+Limit — Advanced searches are limited.
+Alt — Gemini
+
+### Ollama
+Type — Local AI
+Url — https://ollama.com/download
+Use — Run a compatible language model on your own computer.
+Steps — Install the desktop application. Pick a small local model allowed by your organisation and its licence, download it, then disconnect and test with a fictional prompt. Avoid cloud models.
+Limit — Needs compatible hardware, storage and a model download.
+Alt — LibreOffice
+
+### whisper.cpp
+Type — Local AI
+Url — https://github.com/ggml-org/whisper.cpp
+Use — Transcribe permitted recordings locally.
+Steps — Follow the repository quick start to build the CLI with CMake. Download a suitable model and test on its supplied sample before using an authorised recording.
+Limit — Technical setup. Model files and CPU time required.
+Alt — Audacity
+
+### Canva
+Type — Design
+Url — https://www.canva.com
+Use — Turn a brief into a social post or slide.
+Steps — Choose a blank design and free assets. Add the approved copy, preview on mobile and export a PNG.
+Limit — Premium assets and AI features may cost extra. Use only Free items.
+Alt — GIMP
+
+### Google Sheets
+Type — Productivity
+Url — https://sheets.google.com
+Use — Track tasks or run the library formulas.
+Steps — Create a blank sheet. Enter a recipe’s headers in row 1 and test with mock rows. Paste the formula into its specified cell.
+Limit — Account and storage limits. No AI add-on required.
+Alt — LibreOffice
+
+### Google Docs
+Type — Productivity
+Url — https://docs.google.com
+Use — Keep drafts and reusable instructions.
+Steps — Create a private document. Add headings for inputs, prompt and reviewed result. Confirm sharing is restricted.
+Limit — Google account storage applies.
+Alt — LibreOffice
+
+### Google Slides
+Type — Design
+Url — https://slides.google.com
+Use — Build a presentation from an outline.
+Steps — Start a blank presentation. Turn each main point into one slide and place supporting evidence in the notes.
+Limit — Uses Google storage. Advanced recording features excluded.
+Alt — LibreOffice
+
+### Google Forms
+Type — Productivity
+Url — https://forms.google.com
+Use — Collect structured requests.
+Steps — Create a blank form with task and deadline fields. In Responses, select a spreadsheet destination and submit a fictional test.
+Limit — Review sign-in, email collection and sharing settings.
+Alt — Google Sheets
+
+### Google Calendar
+Type — Productivity
+Url — https://calendar.google.com
+Use — Protect time for recurring work.
+Steps — Create a private event. Set a repeat interval, confirm the time zone and add a notification without guests.
+Limit — Notifications depend on device settings.
+Alt — Google Sheets
+
+### Google Drive
+Type — Productivity
+Url — https://drive.google.com
+Use — Organise approved reference material.
+Steps — Create a restricted folder. Upload one public sample and inspect who has access before adding more.
+Limit — Storage is shared across Google services.
+Alt — LibreOffice
+
+### Gmail
+Type — Productivity
+Url — https://mail.google.com
+Use — Organise requests and draft replies.
+Steps — Use a test email to create a label and a matching filter on desktop. Review matches before applying it. Avoid automatic forwarding.
+Limit — Storage and sending limits apply.
+Alt — Google Docs
+
+### Google Apps Script
+Type — Automation
+Url — https://developers.google.com/apps-script
+Use — Automate repeated spreadsheet operations.
+Steps — From a test Sheet open Extensions › Apps Script. Follow the official spreadsheet quickstart, review scopes and run manually before adding a trigger.
+Limit — Consumer quotas and admin policies apply.
+Alt — Google Sheets
+
+### Google Colab
+Type — Development
+Url — https://colab.research.google.com
+Use — Explore sample data in Python.
+Steps — Start a notebook on a free CPU runtime. Run a sample calculation, check its output and save your work before disconnecting.
+Limit — Compute time varies. Runtimes can disconnect.
+Alt — VS Code
+
+### VS Code
+Type — Development
+Url — https://code.visualstudio.com
+Use — Write, run and review code on desktop.
+Steps — Install the editor. Open a local practice folder, select the required runtime and run a small test before adding extensions.
+Limit — Some third-party extensions and runtimes have separate terms.
+Alt — Google Colab
+
+### OBS Studio
+Type — Media
+Url — https://obsproject.com
+Use — Record tutorials and demos.
+Steps — Install OBS. Add a window capture source, check the microphone meter and play back a short test recording.
+Limit — Desktop hardware and disk space required.
+Alt — Kdenlive
+
+### Audacity
+Type — Media
+Url — https://www.audacityteam.org
+Use — Record and edit voice tracks.
+Steps — Install the desktop editor. Record a short test, trim pauses and export a WAV. Keep the original audio.
+Limit — Optional third-party plugins excluded.
+Alt — Kdenlive
+
+### LibreOffice
+Type — Productivity
+Url — https://www.libreoffice.org
+Use — Keep spreadsheets, slides and documents offline.
+Steps — Install the desktop suite. Open Calc for a tracker or Writer for text, save locally and test with fictional content.
+Limit — Desktop only. Check imported formula and document formatting.
+Alt — Local text editor
+
+### GIMP
+Type — Design
+Url — https://www.gimp.org
+Use — Edit images locally.
+Steps — Install the desktop version. Open a duplicate image, edit on a new layer and export a copy.
+Limit — Manual editing. Keep a layered original.
+Alt — Krita
+
+### Inkscape
+Type — Design
+Url — https://inkscape.org
+Use — Design scalable vector graphics.
+Steps — Install the desktop app. Start a new document, draw shapes, save SVG and test a PNG export.
+Limit — Manual editing on desktop.
+Alt — Krita
+
+### Kdenlive
+Type — Media
+Url — https://kdenlive.org
+Use — Edit footage and subtitles locally.
+Steps — Create a project matching your footage. Import clips, place them on the timeline and render a short test.
+Limit — Rendering uses local hardware.
+Alt — OBS Studio
+
+### Zotero
+Type — Research
+Url — https://www.zotero.org
+Use — Manage citations and reading lists.
+Steps — Install Zotero. Create a collection, add a public article by identifier and verify its bibliographic data.
+Limit — Local use is free. Online file sync has a quota.
+Alt — LibreOffice
+
+### Blender
+Type — Design
+Url — https://www.blender.org
+Use — Build 3D scenes and product visuals.
+Steps — Install the desktop app, open a sample, adjust the camera and render one still before animating.
+Limit — Requires suitable graphics hardware.
+Alt — Krita
+
+### draw.io
+Type — Design
+Url — https://app.diagrams.net
+Use — Map a process or system.
+Steps — Choose Device storage, open a blank flowchart and connect your steps. Export the result as SVG.
+Limit — Check where you save the diagram.
+Alt — Excalidraw
+
+### Krita
+Type — Design
+Url — https://krita.org/en/download/
+Use — Sketch and storyboard offline.
+Steps — Use the free desktop installer from the official site. Make one layer per panel and export a preview.
+Limit — Some app stores charge. Use the desktop download.
+Alt — GIMP
+
+### Excalidraw
+Type — Design
+Url — https://excalidraw.com
+Use — Sketch a workflow quickly.
+Steps — Open a blank canvas. Map inputs, decisions and outputs. Export a local copy before closing.
+Limit — Skip the paid Plus service. Browser storage can be cleared.
+Alt — draw.io
+
+## Connectors
+
+### Gmail
+Type — mail
+Access — Individual threads and attachments
+Manual — Paste the redacted message body without headers.
+Test — Draft a reply with no recipient.
+Route — Check Gemini
+
+### Google Calendar
+Type — plan
+Access — Events, attendees and possibly edit rights
+Manual — List anonymous time blocks with a time zone.
+Test — Identify a free 30-minute block.
+Route — Check Gemini
+
+### Google Drive
+Type — research
+Access — Files, folders and shared items
+Manual — Upload one permitted public document instead of a folder.
+Test — Locate a phrase in a test document.
+Route — Check Gemini
+
+### Google Sheets
+Type — data
+Access — Cell values, formulas and potentially edits
+Manual — Export only a sanitised tab as CSV.
+Test — Recalculate the total for two sample rows.
+Route — Manual first
+
+### Microsoft Outlook
+Type — mail
+Access — Mail, contacts and calendar items
+Manual — Copy an anonymised message and manually enter availability.
+Test — Write a three-line recap.
+Route — Manual first
+
+### OneDrive
+Type — research
+Access — Personal and shared files
+Manual — Copy an authorised excerpt from one file.
+Test — Find a test heading and summarise it.
+Route — Manual first
+
+### Slack
+Type — write
+Access — Messages and accessible channels
+Manual — Paste three fictional thread replies without names.
+Test — Extract open actions without posting.
+Route — Manual first
+
+### Microsoft Teams
+Type — plan
+Access — Meetings, chats and shared files
+Manual — Type a short fictional meeting summary.
+Test — Separate decisions from unresolved questions.
+Route — Manual first
+
+### GitHub
+Type — code
+Access — Repository content, issues and possible write permissions
+Manual — Use a small public example without tokens or secrets.
+Test — Suggest a unit test without modifying code.
+Route — Check Copilot
+
+### HubSpot
+Type — data
+Access — Deals, contact records and notes
+Manual — Use deal stage, value and an anonymous ID only.
+Test — Count opportunities by stage.
+Route — Manual first
+
+### Salesforce
+Type — data
+Access — Accounts, opportunities and activities
+Manual — Create a mock table of stage and days since contact.
+Test — Identify opportunities overdue for review.
+Route — Manual first
+
+### Notion
+Type — write
+Access — Selected pages and databases
+Manual — Paste text from a public sample page.
+Test — Turn a checklist into a short SOP.
+Route — Manual first
+
+### Jira
+Type — code
+Access — Issues, project fields and comments
+Manual — Paste a mock issue with acceptance criteria.
+Test — Draft tests for the acceptance criteria.
+Route — Manual first
+
+### Google Analytics
+Type — data
+Access — Traffic metrics and property identifiers
+Manual — Use aggregated public demo counts by channel.
+Test — Compare channel shares against totals.
+Route — Manual first
+
+### YouTube
+Type — creative
+Access — Video information, transcripts or account activity
+Manual — Provide a public URL and permitted transcript excerpt.
+Test — Suggest a new title based on the excerpt.
+Route — Manual first
+
+### WhatsApp Business
+Type — mail
+Access — Customer conversations, numbers and sending permissions
+Manual — Write a fictional question. Copy the reviewed draft manually and respect consent.
+Test — Create a reply template without sending it.
+Route — Manual first
+
+### Google Docs
+Type — write
+Access — Document text, sharing context and comments
+Manual — Copy only a public paragraph with its heading.
+Test — Create a plain-language outline.
+Route — Manual first
+
+### Dropbox
+Type — research
+Access — Files and folder metadata
+Manual — Use a single permitted, redacted file.
+Test — Compare headings in a short sample.
+Route — Manual first
+
+### Trello
+Type — plan
+Access — Boards, cards and assignments
+Manual — Type three fictional card titles and dates.
+Test — Order the cards by urgency.
+Route — Manual first
+
+### Instagram
+Type — creative
+Access — Profile, published content and possibly messages
+Manual — Provide anonymised reach and engagement totals only.
+Test — Compare two sample posts.
+Route — Manual first
+
+## Reusable prompts
+
+### Lead research
+Type — research
+Input — public company notes and product brief
+Task — Identify three plausible customer needs. Pair each with a discovery question and label hypotheses.
+Example — A retailer is opening six branches. We offer staff scheduling.
+Role — Sales executive
+
+### Cold outreach
+Type — write
+Input — prospect context and one verified benefit
+Task — Draft a 70-word introduction with a specific opening, a useful offer and one low-pressure question.
+Example — The buyer runs three stores. Our tool brings schedules together.
+Role — Sales executive
+
+### Client follow-ups
+Type — mail
+Input — last conversation and next action
+Task — Write a short recap and two follow-ups, each adding a new reason to reply. Leave dates unconfirmed unless agreed.
+Example — Demo complete. Buyer requested a sample report before Friday.
+Role — Sales executive
+
+### Pipeline review
+Type — data
+Input — anonymous deal stages, values and last activity
+Task — Rank stalled deals by time since contact. Show a next action and total value by stage without projecting wins.
+Example — A, demo, ₹9000, 12 days. B, trial, ₹4200, 2 days.
+Role — Sales executive
+
+### Job descriptions
+Type — write
+Input — role, duties and essential experience
+Task — Write an inclusive job description with outcomes, required qualifications and a separate preferred list.
+Example — Shift lead, train new hires, coordinate handovers.
+Role — HR executive
+
+### Employee onboarding
+Type — plan
+Input — start date and list of teams
+Task — Build a first-week checklist with owners, dependencies and a Friday check-in.
+Example — New analyst starts Monday. IT needs two days for access.
+Role — HR executive
+
+### Policy questions
+Type — research
+Input — approved public policy excerpt
+Task — Answer in plain language with the supporting clause for each claim. Escalate ambiguities to HR.
+Example — Clause 3 says leave requests require five days’ notice.
+Role — HR executive
+
+### Feedback themes
+Type — data
+Input — anonymous survey themes and counts
+Task — Group recurring themes with exact counts. Flag gaps, avoid identifying individuals and propose discussion questions.
+Example — Training 12, communication 9, equipment 3.
+Role — HR executive
+
+### Campaign briefs
+Type — plan
+Input — audience, goal and channel
+Task — Build a one-week campaign with a clear message, channel choices and a measurement plan using organic reach.
+Example — Local cafe wants weekday visits through Instagram.
+Role — Digital marketer
+
+### SEO outlines
+Type — research
+Input — topic and customer questions
+Task — Map search intent to a title, headings and FAQ. Do not invent keyword volumes.
+Example — Home gardening. How much sunlight do herbs need?
+Role — Digital marketer
+
+### Ad copy
+Type — write
+Input — product facts and target audience
+Task — Write three distinct headlines and two short calls to action with no unsupported claims.
+Example — Reusable bottles, commuters, leak-tested lid.
+Role — Digital marketer
+
+### Campaign reporting
+Type — data
+Input — channel-level spend, clicks and enquiries
+Task — Calculate cost per enquiry and conversion rates, flag zero denominators and suggest one controlled test.
+Example — Search ₹900, 80 clicks, 6 enquiries. Social ₹600, 90 clicks, 3 enquiries.
+Role — Digital marketer
+
+### Debugging
+Type — code
+Input — minimal reproducible example and expected result
+Task — Explain the failure, propose a small fix and give a regression test. Separate observations from guesses.
+Example — JavaScript function total(xs) returns xs.reduce((a,b)=>a+b). Empty arrays should return 0.
+Role — Software developer
+
+### Test design
+Type — code
+Input — function contract and edge conditions
+Task — Create a table of normal, boundary and invalid cases with expected outputs, then draft unit tests.
+Example — A booking accepts 1 to 6 guests, integers only.
+Role — Software developer
+
+### Code documentation
+Type — write
+Input — public function signature and examples
+Task — Write a README section with inputs, outputs, one runnable example and known limits.
+Example — slugify(text) lowercases and replaces spaces with hyphens.
+Role — Software developer
+
+### Sprint breakdown
+Type — plan
+Input — feature request and dependencies
+Task — Split into small implementation tickets with acceptance tests and a sensible build order.
+Example — Add a saved filter to an existing item list.
+Role — Software developer
+
+### Short video scripts
+Type — creative
+Input — topic, length and verified facts
+Task — Write a spoken hook, timed narration, shot list and closing question. Fit the stated duration.
+Example — A 30-second clip on organising a small desk using two trays.
+Role — Content creator
+
+### Content calendar
+Type — plan
+Input — audience, themes and posting frequency
+Task — Create a week of distinct angles, formats and production tasks. Avoid repeating the same opening.
+Example — New parents, three posts about organising family photos.
+Role — Content creator
+
+### Fact checking
+Type — research
+Input — script claims and source extracts
+Task — Map each claim to supporting text. Mark unsupported statements and suggest a safer rewrite.
+Example — Draft says all tutorials are free. Source says two free lessons.
+Role — Content creator
+
+### Caption writing
+Type — write
+Input — video summary and desired audience response
+Task — Draft three concise captions with different openings, an accessible description and a relevant question.
+Example — A sunrise time-lapse of Chennai. Ask for favourite viewpoints.
+Role — Content creator
+
+### 90-day planning
+Type — plan
+Input — current bottleneck, goals and team size
+Task — Create a 30, 60 and 90-day plan with one accountable role and one measurable outcome per phase.
+Example — Two-person studio wants fewer late client handovers.
+Role — Business owner
+
+### Business review
+Type — data
+Input — anonymous monthly sales and expense totals
+Task — Compare revenue and expense trends, compute the differences and list questions before decisions.
+Example — May revenue 100, expenses 80. June revenue 115, expenses 92.
+Role — Business owner
+
+### Process documentation
+Type — write
+Input — rough process notes
+Task — Draft a numbered operating procedure with prerequisites, quality checks, exceptions and handoff.
+Example — New order arrives, verify stock, pack, confirm delivery.
+Role — Business owner
+
+### Customer feedback
+Type — mail
+Input — anonymous feedback and policy boundaries
+Task — Draft a considerate reply and a separate internal action list without promising unauthorised compensation.
+Example — A delivery was late. The team can check tracking.
+Role — Business owner
+
+### Lesson plans
+Type — plan
+Input — grade, topic and lesson length
+Task — Design an opening question, guided practice, independent activity and exit ticket with timings.
+Example — Grade 6, fractions, 40 minutes.
+Role — Teacher
+
+### Quiz creation
+Type — research
+Input — approved lesson text and grade
+Task — Write five source-grounded questions from recall to application. Include a separate answer key and evidence.
+Example — A triangle has three sides. An equilateral triangle has equal sides.
+Role — Teacher
+
+### Worksheets
+Type — write
+Input — learning goal and example problem
+Task — Produce a scaffolded worksheet with hints, three difficulty levels and model answers.
+Example — Add fractions with the same denominator. Example 2/7 + 3/7.
+Role — Teacher
+
+### Classroom visuals
+Type — creative
+Input — topic and learner needs
+Task — Describe a three-panel teaching visual with labels, alt text and teacher notes for each.
+Example — Explain a seed growing into a plant for grade 3.
+Role — Teacher
+
+### Study schedule
+Type — plan
+Input — exam dates, topics and daily availability
+Task — Create a realistic revision timetable with spaced reviews and rest breaks.
+Example — Two weeks to maths exam, 45 minutes daily, algebra and geometry.
+Role — Student
+
+### Revision notes
+Type — research
+Input — lecture notes and learning objectives
+Task — Summarise the core ideas, link each to the provided notes and mark anything unclear.
+Example — Demand falls as price rises, other factors held constant.
+Role — Student
+
+### Practice questions
+Type — write
+Input — topic, example and difficulty
+Task — Give three practice problems, then separate hints. Wait for my attempt before showing worked solutions.
+Example — Beginner algebra, solve 2x+3=9.
+Role — Student
+
+### Research outline
+Type — research
+Input — assignment question and permitted reading list
+Task — Build an outline with evidence requirements, unanswered questions and a citation checklist. Do not write the submission.
+Example — Compare urban transport options using two assigned readings.
+Role — Student
+
+### Patient education
+Type — write
+Input — public approved information and reading level
+Task — Translate approved material into plain language. Preserve cautions and flag every clinical statement for clinician review.
+Example — Public clinic guide asks visitors to bring a medication list.
+Role — Doctor
+
+### Literature summaries
+Type — research
+Input — published abstract and research question
+Task — Extract design, population, reported findings and limitations with exact references. Avoid treatment advice.
+Example — Abstract describes a survey of 40 volunteers at one site.
+Role — Doctor
+
+### Clinic checklists
+Type — plan
+Input — non-clinical office routine
+Task — Draft an administrative checklist with role assignments and a final sign-off.
+Example — Check reception supplies and confirm waiting room signs.
+Role — Doctor
+
+### Public FAQs
+Type — mail
+Input — published clinic hours and procedures
+Task — Draft a general administrative response with clear next steps. Route health questions to a clinician.
+Example — Reception hours are 9 to 5. Walk-ins depend on capacity.
+Role — Doctor
+
+### Reconciliation
+Type — data
+Input — fictional ledger lines and bank totals
+Task — Match exact amounts and IDs, flag unmatched items and explain the arithmetic without posting entries.
+Example — Ledger A 200, B 350. Bank A 200, B 305.
+Role — Accountant
+
+### Expense categorisation
+Type — data
+Input — sample expenses and category rules
+Task — Return a category and rule reference per item. Place uncertain entries in a review queue.
+Example — Paper 120, courier 60. Categories supplies and delivery.
+Role — Accountant
+
+### Monthly close
+Type — plan
+Input — reporting dates and dependencies
+Task — Create an ordered close checklist with reviewer, dependency and evidence columns.
+Example — Bank statement on day 1, review on day 3.
+Role — Accountant
+
+### Variance notes
+Type — write
+Input — fictional budget and actual totals
+Task — Explain differences in plain language, separate verified reasons from open questions and show calculations.
+Example — Budget 1000, actual 1150, no reason recorded.
+Role — Accountant
+
+### Account research
+Type — research
+Input — public company information and offering
+Task — Build a one-page account brief with facts, possible needs, buying roles and discovery questions.
+Example — A manufacturer runs three shifts. We offer attendance software.
+Role — Business development manager
+
+### Proposal drafting
+Type — write
+Input — scope, agreed deliverables and exclusions
+Task — Draft an executive summary, deliverables, assumptions and unconfirmed items. Never invent pricing.
+Example — One payroll pilot for two sites. Migration excluded.
+Role — Business development manager
+
+### Objection handling
+Type — mail
+Input — buyer concern and verified product capabilities
+Task — Create an empathetic response, two discovery questions and a low-risk next step.
+Example — Buyer fears disruption. A sandbox demo is available.
+Role — Business development manager
+
+### Demo preparation
+Type — plan
+Input — buyer roles, goals and available time
+Task — Write a timed demo agenda with discovery questions, proof points and a next-step checkpoint.
+Example — 20 minutes with an HR head to discuss attendance reporting.
+Role — Business development manager
+
+### Interview guides
+Type — write
+Input — role and job-relevant competencies
+Task — Write standard behavioural questions, neutral follow-ups and evidence anchors for human interviewers.
+Example — Support associate needs to explain policies clearly.
+Role — Recruiter
+
+### Hiring coordination
+Type — plan
+Input — interview stages, durations and time zones
+Task — Propose an interview timetable with breaks, time zones and unconfirmed slots clearly marked.
+Example — Two 30-minute rounds on Thursday afternoon in IST.
+Role — Recruiter
+
+### Candidate communication
+Type — mail
+Input — process stage and approved details
+Task — Draft an inclusive status update with a clear timeline, contact and accommodation option.
+Example — Next round is a group presentation, date pending.
+Role — Recruiter
+
+### Role requirements
+Type — research
+Input — approved role brief and team objectives
+Task — Separate necessary skills from preferences and list ambiguities to resolve. Do not evaluate people.
+Example — Role involves SQL queries. Python is useful but optional.
+Role — Recruiter
+
+### Post scheduling
+Type — plan
+Input — platforms, cadence and campaign goals
+Task — Create a weekly posting and production schedule including review deadlines and content variety.
+Example — Two LinkedIn texts and three Instagram reels on office productivity.
+Role — Social media manager
+
+### Reel ideas
+Type — creative
+Input — topic and audience
+Task — Pitch five distinct vertical video concepts with opening visual, spoken hook and closing interaction.
+Example — Show students how to organise a backpack.
+Role — Social media manager
+
+### Comment replies
+Type — mail
+Input — anonymous comments and moderation rules
+Task — Draft brief replies in brand voice, highlighting any messages requiring human escalation.
+Example — Comment asks when the next workshop opens.
+Role — Social media manager
+
+### Engagement analysis
+Type — data
+Input — post-level reach and interactions
+Task — Calculate interactions divided by reach and compare formats. Flag low sample sizes.
+Example — Carousel 400 reach, 36 interactions. Video 210 reach, 22 interactions.
+Role — Social media manager
+
+### Creative briefs
+Type — creative
+Input — client goals and visual constraints
+Task — Propose three design directions with hierarchy, contrast, layout and rationale.
+Example — A blue and white identity for a local library.
+Role — Graphic designer
+
+### Brand guidelines
+Type — write
+Input — approved typography, colours and examples
+Task — Draft voice, spacing, logo usage and accessibility guidelines. Identify missing specifications.
+Example — Use dark navy headings and a cream background.
+Role — Graphic designer
+
+### Design critique
+Type — research
+Input — design description and requirements
+Task — Compare each requirement to the described design. Suggest prioritised improvements and checks.
+Example — A mobile flyer has dense copy. Priority is event registration.
+Role — Graphic designer
+
+### Asset handoff
+Type — plan
+Input — deliverables and target platforms
+Task — Build an export checklist with dimensions to verify, filenames, formats and approval steps.
+Example — Web logo, print poster, Instagram story.
+Role — Graphic designer
+
+### Rough cut planning
+Type — creative
+Input — timestamped transcript and duration
+Task — Create an edit decision list with in and out times and reasons. Preserve meaning and flag missing footage.
+Example — 0–5 intro, 5–20 demo, 20–30 recap. Target 20 seconds.
+Role — Video editor
+
+### Subtitle cleanup
+Type — write
+Input — time-coded transcript
+Task — Fix punctuation and suggest readable line breaks while preserving timings, names and meaning.
+Example — 00:00:01 to 00:00:04 welcome to the workshop
+Role — Video editor
+
+### Shot lists
+Type — plan
+Input — script and available locations
+Task — Group required shots by location with framing, action, props and continuity notes.
+Example — A cook prepares tea in a home kitchen.
+Role — Video editor
+
+### Audio review
+Type — creative
+Input — time-coded sound notes and platform
+Task — Create an audio cleanup checklist by time range. Flag clipping and music rights questions for review.
+Example — Wind at 0:10, dialogue starts at 0:15, music source unknown.
+Role — Video editor
+
+### Data cleaning
+Type — data
+Input — sample columns, values and rules
+Task — Profile nulls, duplicates and inconsistent formats. Give reversible cleaning steps with validation checks.
+Example — Order IDs 001, 001, 003. Dates use two formats.
+Role — Data analyst
+
+### Query drafting
+Type — code
+Input — fictional schema and question
+Task — Draft a read-only SQL query, explain joins and provide a small expected result for a test fixture.
+Example — orders(id, region, total). Find total sales by region.
+Role — Data analyst
+
+### Dashboard planning
+Type — plan
+Input — audience, decisions and available fields
+Task — Specify metric definitions, filters, chart types and refresh checks for a one-page dashboard.
+Example — Managers need weekly ticket counts and resolution times.
+Role — Data analyst
+
+### Insight reporting
+Type — write
+Input — verified summary statistics and caveats
+Task — Write three decision-relevant observations and list limitations. Avoid causal claims.
+Example — Weekly orders rose from 100 to 115 during a promotion.
+Role — Data analyst
+
+### Requirements briefs
+Type — write
+Input — stakeholder notes and business goal
+Task — Draft a requirements document with scope, dependencies, acceptance tests and open questions.
+Example — Users want invoices filtered by date and status.
+Role — Business analyst
+
+### User stories
+Type — plan
+Input — requested feature and personas
+Task — Split into user stories with Given-When-Then criteria and exception cases.
+Example — An admin needs to export a monthly report.
+Role — Business analyst
+
+### Process mapping
+Type — creative
+Input — current steps and handoffs
+Task — Return ordered nodes, decisions, loops and bottlenecks for a swimlane diagram.
+Example — Sales submits a request. Finance approves or sends it back.
+Role — Business analyst
+
+### Gap analysis
+Type — research
+Input — current and target process descriptions
+Task — Map differences to business impact, supporting evidence, dependencies and an unanswered question.
+Example — Current reports are weekly. Target is daily.
+Role — Business analyst
+
+### Meeting minutes
+Type — write
+Input — anonymous meeting notes
+Task — Extract decisions, owners, deadlines and open questions. Leave unknown owners blank.
+Example — Design approved. QA team to test by Friday.
+Role — Project manager
+
+### Milestone planning
+Type — plan
+Input — project scope, deadline and dependencies
+Task — Order milestones, note critical dependencies and propose checkpoints for late delivery.
+Example — Four weeks to launch. Testing must follow design approval.
+Role — Project manager
+
+### Risk register
+Type — data
+Input — observed project risks and evidence
+Task — Group risks by exposure with a rationale, owner to confirm and early warning sign.
+Example — Vendor has not confirmed delivery. Test window is three days.
+Role — Project manager
+
+### Status updates
+Type — mail
+Input — completed work, blockers and next goals
+Task — Write a concise stakeholder update with a clear decision request and no guessed dates.
+Example — Prototype complete, waiting for procurement approval.
+Role — Project manager
+
+### Circular summaries
+Type — research
+Input — public circular and applicable jurisdiction
+Task — Summarise dates, scope and exceptions with exact clause references. Require professional verification.
+Example — Fictional notice section 2 applies to entities filing after 1 May.
+Role — Chartered accountant
+
+### Audit planning
+Type — plan
+Input — sample process and audit scope
+Task — Prepare a test checklist with objective, evidence request and reviewer fields.
+Example — Review fictional purchase approval records for one month.
+Role — Chartered accountant
+
+### Working papers
+Type — data
+Input — fictional sample values and tolerance
+Task — List arithmetic exceptions, show computations and preserve a review trail without issuing an opinion.
+Example — Limit 500. Samples 430, 501, 620.
+Role — Chartered accountant
+
+### Client requests
+Type — mail
+Input — approved list of missing documents
+Task — Draft a neutral request with due dates and instructions to use the approved secure portal.
+Example — Missing signed inventory summary, due Tuesday.
+Role — Chartered accountant
+
+### Case summaries
+Type — research
+Input — public judgment extract and jurisdiction
+Task — Distinguish facts, issue, holding and reasoning with paragraph references. Never invent case citations.
+Example — Fictional paragraph 3 states notice was sent on Monday.
+Role — Lawyer
+
+### Clause comparison
+Type — data
+Input — two public model clauses
+Task — Produce a side-by-side comparison of changes, ambiguities and questions for counsel.
+Example — A says 30 days’ notice. B says 30 business days.
+Role — Lawyer
+
+### Document checklist
+Type — plan
+Input — public procedure and required documents
+Task — Extract each document, dependency and stated date with the supporting section. Flag missing dates.
+Example — Example policy requires a form before a review.
+Role — Lawyer
+
+### Plain-language drafting
+Type — write
+Input — public template text and intended reader
+Task — Rewrite for clarity while preserving defined terms. Highlight potential changes in meaning for legal review.
+Example — The applicant shall furnish a copy upon request.
+Role — Lawyer
+
+### Appointment reminders
+Type — mail
+Input — generic visit type and public contact channel
+Task — Write an opt-in reminder template and rescheduling option. Use placeholders only and omit medical details.
+Example — Appointment at [time]. Reschedule through [clinic number].
+Role — Dentist & clinic owner
+
+### Front desk procedures
+Type — plan
+Input — reception steps and roles
+Task — Draft an opening-to-closing administrative checklist with privacy checks and exception handoffs.
+Example — Check reception desk, verify signage, close registers.
+Role — Dentist & clinic owner
+
+### Clinic content
+Type — creative
+Input — approved public topic and format
+Task — Outline an educational carousel with simple captions and suggested visuals. Flag medical claims for review.
+Example — Explain what to bring to a first appointment.
+Role — Dentist & clinic owner
+
+### Appointment trends
+Type — data
+Input — fictional weekly booking and attendance totals
+Task — Calculate attendance and missed-visit rates with denominators and suggest a process experiment.
+Example — Week 1 booked 40, attended 32. Week 2 booked 50, attended 44.
+Role — Dentist & clinic owner
+
+### Listing copy
+Type — write
+Input — verified property details
+Task — Write a factual listing, flag missing measurements and avoid discriminatory or exaggerated language.
+Example — Two bedrooms, 900 square feet, covered parking.
+Role — Real estate agent
+
+### Enquiry replies
+Type — mail
+Input — property facts and anonymous enquiry
+Task — Answer the stated question and ask about viewing availability without inventing offers.
+Example — Visitor requests Saturday. Viewing hours are 10 to 4.
+Role — Real estate agent
+
+### Viewing schedules
+Type — plan
+Input — available slots and travel times
+Task — Propose a route with buffer times, listing conflicts and unconfirmed visits.
+Example — Three viewings of 30 minutes each with 20 minutes of travel.
+Role — Real estate agent
+
+### Property comparison
+Type — data
+Input — listing facts and stated criteria
+Task — Build a comparable table using consistent units. Highlight unknowns without predicting returns.
+Example — A 900 sq ft with parking. B 1100 sq ft, parking unknown.
+Role — Real estate agent
+
+### Ticket replies
+Type — mail
+Input — anonymised issue and approved policy
+Task — Draft an empathetic reply with a verified next step and escalation path.
+Example — An order is late. Tracking is available after dispatch.
+Role — Customer support
+
+### FAQ creation
+Type — write
+Input — resolved examples and process notes
+Task — Turn repeat questions into a searchable FAQ with steps and escalation criteria.
+Example — Customers ask how to change their preferred language.
+Role — Customer support
+
+### Issue analysis
+Type — data
+Input — ticket categories and weekly counts
+Task — Compare category shares, identify the largest change and propose investigation questions.
+Example — Login 20 then 35. Billing 15 then 12.
+Role — Customer support
+
+### Knowledge lookup
+Type — research
+Input — approved support article and customer question
+Task — Answer using only the article, quote the relevant section and flag unresolved issues.
+Example — Policy allows delivery address edits before dispatch.
+Role — Customer support
+
+### Business audits
+Type — research
+Input — process notes and evidence
+Task — Identify bottlenecks with evidence, assumptions, impact and validation questions.
+Example — Three departments re-enter the same order details.
+Role — Management consultant
+
+### Strategy roadmaps
+Type — plan
+Input — goals, constraints and current operations
+Task — Build a 90-day sequence of experiments with owners, success measures and stop conditions.
+Example — Small clinic wants to reduce front desk waiting time.
+Role — Management consultant
+
+### Client presentations
+Type — creative
+Input — approved findings and decision sought
+Task — Outline a six-slide narrative with a message, visual, evidence and speaker notes per slide.
+Example — Two approval steps overlap. Seek agreement for a trial.
+Role — Management consultant
+
+### Opportunity sizing
+Type — data
+Input — fictional volumes, durations and costs
+Task — Estimate a low and high scenario showing units, assumptions and sensitivities. Avoid guaranteed savings.
+Example — 200 tasks a month, 3 to 5 minutes potentially saved per task.
+Role — Management consultant
+
+### Product listings
+Type — write
+Input — catalogue specifications and target use
+Task — Create a searchable title, five factual benefits and a missing information checklist.
+Example — Cotton tote, 12 litres, washable, blue.
+Role — E-commerce seller
+
+### Review analysis
+Type — data
+Input — anonymous review tags and counts
+Task — Rank recurring issues, separate frequency from severity and suggest one product test.
+Example — Zipper 10 mentions, colour 5 mentions, packaging 2 mentions.
+Role — E-commerce seller
+
+### Order updates
+Type — mail
+Input — confirmed order stage and policy
+Task — Write a status template with placeholders and an approved help channel. Omit personal data.
+Example — Order packed, tracking link due after dispatch.
+Role — E-commerce seller
+
+### Product photography
+Type — creative
+Input — product dimensions and features
+Task — Plan five honest product shots with props, lighting and visible scale cues.
+Example — Ceramic cup, 300 ml, matte green finish.
+Role — E-commerce seller
+
+## Google Sheets recipes
+
+Use the three given headers in A1:C1, Result in D1 and sample row in A2:C2. Put formula in D2, then fill down. Use English function names and adapt separators to locale. Test first.
+
+### Overdue follow-ups
+Type — mail
+Headers — Item,Due date,Status
+Row — A,2025-02-14,Open
+Formula — =IF(OR(A2="",B2="",C2="Done"),"",IF(B2<TODAY(),"Follow up","Wait"))
+Trigger — The due date passes while the item stays open.
+Out — Flags items that need attention today.
+
+### Reply reminders
+Type — mail
+Headers — Request,Received,Answered
+Row — Sample,2025-04-10,No
+Formula — =IF(OR(A2="",B2="",C2="Yes"),"",IF(TODAY()-B2>=2,"Review reply","Pending"))
+Trigger — A message has waited two calendar days.
+Out — Creates a review queue without sending messages.
+
+### Weekly deadlines
+Type — plan
+Headers — Task,Due,Owner
+Row — Review,2025-01-01,Team
+Formula — =IF(B2="","",IF(AND(B2>=TODAY(),B2<TODAY()+7),"This week","Outside window"))
+Trigger — The due date enters the next seven days.
+Out — Labels tasks inside the rolling week.
+
+### Workload check
+Type — plan
+Headers — Task,Minutes available,Minutes needed
+Row — Review,30,45
+Formula — =IF(COUNT(B2:C2)<2,"",IF(C2>B2,"Reschedule","Fits"))
+Trigger — An estimate or time budget changes.
+Out — Highlights overbooked tasks.
+
+### Draft approval
+Type — write
+Headers — Draft,Reviewed,Approved
+Row — Sample,Yes,No
+Formula — =IF(A2="","",IF(AND(B2="Yes",C2="Yes"),"Ready","Hold"))
+Trigger — A reviewer changes a Yes or No field.
+Out — Holds each draft until both checks pass.
+
+### Copy length
+Type — write
+Headers — Draft,Text,Character limit
+Row — Banner,Try a short sample,12
+Formula — =IF(B2="","",IF(LEN(B2)>C2,"Trim "&(LEN(B2)-C2),"Fits"))
+Trigger — New copy is pasted.
+Out — Reports how many characters to remove.
+
+### Duplicate checks
+Type — data
+Headers — Record ID,Category,Value
+Row — A1,Example,120
+Formula — =IF(A2="","",IF(COUNTIF($A$2:A2,A2)>1,"Duplicate","First"))
+Trigger — An ID appears again.
+Out — Marks duplicates without deleting records.
+
+### Variance monitor
+Type — data
+Headers — Item,Expected,Actual
+Row — A,100,115
+Formula — =IF(COUNT(B2:C2)<2,"",IF(B2=0,"Review base",TEXT((C2-B2)/B2,"0.0%")))
+Trigger — Actual figures are updated.
+Out — Calculates percentage variance and handles a zero base.
+
+### Missing evidence
+Type — research
+Headers — Claim,Source,Checked
+Row — Claim A,,No
+Formula — =IF(A2="","",IF(B2="","Find source",IF(C2="Yes","Checked","Verify")))
+Trigger — A claim or source is added.
+Out — Labels claims with missing or unchecked evidence.
+
+### Reference refresh
+Type — research
+Headers — Reference,Last checked,Validity in days
+Row — Manual,2025-01-01,30
+Formula — =IF(OR(B2="",C2=""),"",IF(TODAY()>=B2+C2,"Refresh","Current"))
+Trigger — A review interval elapses.
+Out — Queues older sources for rechecking.
+
+### Publishing queue
+Type — creative
+Headers — Asset,Publish date,Approved
+Row — Reel,2025-01-01,Yes
+Formula — =IF(OR(A2="",B2=""),"",IF(C2<>"Yes","Review",IF(B2<=TODAY(),"Publish manually","Scheduled date ahead")))
+Trigger — An approved asset reaches its target date.
+Out — Flags work ready for manual posting.
+
+### Production essentials
+Type — creative
+Headers — Asset,Copy ready,Visual ready
+Row — Video,Yes,No
+Formula — =IF(A2="","",IF(AND(B2="Yes",C2="Yes"),"Preview","In production"))
+Trigger — Copy or visual readiness changes.
+Out — Identifies assets ready to preview.
+
+### Regression checks
+Type — code
+Headers — Case,Expected,Actual
+Row — Empty list,0,1
+Formula — =IF(A2="","",IF(C2="","Run test",IF(EXACT(B2,C2),"Pass","Investigate")))
+Trigger — A test output is entered.
+Out — Compares exact text and flags mismatches.
+
+### Release gates
+Type — code
+Headers — Feature,Tests passed,Review passed
+Row — Filter,Yes,No
+Formula — =IF(A2="","",IF(AND(B2="Yes",C2="Yes"),"Eligible","Blocked"))
+Trigger — A test or review status changes.
+Out — Reports readiness without deploying.
+
+### Time saved
+Type — all
+Headers — Task,Before minutes,After minutes
+Row — Report,30,18
+Formula — =IF(COUNT(B2:C2)<2,"",B2-C2)
+Trigger — A measured duration is recorded.
+Out — Shows the actual difference in minutes, including any extra time.

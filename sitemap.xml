@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://badgermind.in/</loc>
-    <lastmod>2026-10-18</lastmod>
-  </url>
-  <url>
-    <loc>https://badgermind.in/workshop/</loc>
-    <lastmod>2026-10-31</lastmod>
-  </url>
+<url><loc>https://badgermind.in/</loc></url>
+<url><loc>https://badgermind.in/consulting.html</loc></url>
+<url><loc>https://badgermind.in/ai-automation.html</loc></url>
+<url><loc>https://badgermind.in/ai-with-badgermind.html</loc></url>
+<url><loc>https://badgermind.in/toolkit.html</loc></url>
+<url><loc>https://badgermind.in/about.html</loc></url>
+<url><loc>https://badgermind.in/contact.html</loc></url>
 </urlset>

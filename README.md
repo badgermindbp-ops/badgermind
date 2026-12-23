@@ -10,6 +10,7 @@ Website for Badgermind Business Consulting and AI Automation (badgermind.in). Pl
 | AI with Badgermind | `ai-with-badgermind.html` |
 | AI toolkit | `toolkit.html`, `toolkit.js`, `kit/` |
 | About | `about.html` |
+| Service pages | one file per menu item, 15 in all |
 | Contact | `contact.html` |
 
 - Colours are at the top of `style.css`.

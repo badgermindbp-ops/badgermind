@@ -2,7 +2,7 @@
    Runs in the browser. Answers are sent nowhere unless the visitor shares them. */
 (function () {
   'use strict';
-  var $ = function (id) { return document.getElementById(id); }, D, at = 0, texts = [], files = {}, KEY = 'bm_toolkit';
+  var $ = function (id) { return document.getElementById(id); }, D, at = 0, texts = [], KEY = 'bm_toolkit';
   var A = { name: '', role: null, task: null, hard: null, time: null, detail: '', lang: 'English', offline: false };
   var calm = window.matchMedia('(prefers-reduced-motion:reduce)');
   function e(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
@@ -92,6 +92,8 @@
       '<section class="help"><h3>' + e(say('want this set up for you?')) + '</h3><p>Chanakian can connect it to your own tools and show you or your team how to use it.</p><div class="acts"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/918056327917?text=' + encodeURIComponent(hi) + '">Ask Chanakian on WhatsApp</a><a class="btn line" href="contact.html#toolkit">Send an enquiry</a></div></section>' +
       '<p class="note">Never paste passwords, customer or patient records, or confidential files into an AI tool. Check every answer before you use it. This toolkit is put together from the Badgermind library using your answers.</p></div>';
     $('off').addEventListener('change', function () { A.offline = this.checked; save(); result(); $('off').focus(); });
+    /* Used by the "Use it in your own AI" page. The name is left out on purpose. */
+    try { sessionStorage.setItem('bm_context', 'What you already know about me: I am ' + job + '. My first task is ' + name + '. It takes about ' + TIME[A.time] + ' a day, and ' + H.s + '.' + (A.detail ? ' About my work: ' + A.detail.replace(/[.\s]+$/, '') + '.' : '') + ' ' + LANG[A.lang] + ' Do not ask me these again. Start from here.'); } catch (x) {}
     if (focus) { $('q').focus({ preventScroll: true }); $('tk').scrollIntoView({ block: 'start' }); if (window.gtag) gtag('event', 'toolkit_built', { job: A.role.custom ? 'Other' : A.role.name }); }
   }
 
@@ -100,11 +102,6 @@
     var old = function () { var x = document.createElement('textarea'); x.value = t; x.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(x); x.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (er) {} x.remove(); b.focus(); flash(b, ok ? 'Copied' : 'Select and copy'); };
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { flash(b, 'Copied'); }, old); else old();
   }
-  document.addEventListener('click', function (ev) { var b = ev.target.closest('[data-file]'); if (!b || !files[b.dataset.file]) return;
-    var t = files[b.dataset.file];
-    if (b.dataset.file === 'instructions' && at === 6) t += '\n\nWhat you already know about me: I am ' + an(A.role.name) + '. My first task is ' + low(skills()[A.task].name) + '. It takes about ' + TIME[A.time] + ' a day, and ' + HARD[A.hard].s + '.' + (A.detail ? ' About my work: ' + A.detail.replace(/[.\s]+$/, '') + '.' : '') + ' ' + LANG[A.lang] + ' Do not ask me these again. Start from here.';
-    copy(b, t);
-  });
   $('stage').addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return; var d = b.dataset;
     if (d.c) copy(b, texts[d.c]);
@@ -119,7 +116,6 @@
     if (at === 0) { A.name = $('a-name').value.trim(); next(); }
     else { A.detail = $('a-detail').value.replace(/\s+/g, ' ').trim(); A.lang = document.querySelector('input[name=lang]:checked').value; next(); }
   });
-  ['instructions', 'catalogue'].forEach(function (n) { fetch('kit/' + n + '.txt').then(function (r) { return r.text(); }).then(function (t) { files[n] = t; }); });
   fetch('kit/catalogue.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
     D = d;
     try { var o = JSON.parse(sessionStorage.getItem(KEY)); if (o && o.at > 0 && o.at < 7) { A = o.A; at = o.at; } } catch (x) {}

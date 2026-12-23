@@ -13,6 +13,6 @@ Website for Badgermind Business Consulting and AI Automation (badgermind.in). Pl
 | Contact | `contact.html` |
 
 - Colours are at the top of `style.css`.
-- Logo: replace `<span class="logo"></span>` in each page's header with an image.
+- Logo: `logo.webp` (header), `logo-white.webp` (footer), `favicon.png`.
 - To update the toolkit, replace `kit/catalogue.json` and `kit/catalogue.txt`.
 - The lead form emails enquiries through FormSubmit, on badgermind.in only.

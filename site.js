@@ -4,31 +4,76 @@
   var TO = 'badgermindbusinesspartner@gmail.com';
   function track(n, p) { if (window.gtag) gtag('event', n, p || {}); }
 
-  var m = document.querySelector('.menu'), nav = document.getElementById('nav');
-  function toggle(open) { nav.classList.toggle('open', open); m.setAttribute('aria-expanded', open); m.textContent = open ? 'Close' : 'Menu'; }
-  m.addEventListener('click', function () { toggle(!nav.classList.contains('open')); });
-  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; var o = document.querySelector('.drop.open'); if (o) { var inside = o.contains(document.activeElement); show(null); if (inside) o.querySelector('.chev').focus(); } else if (nav.classList.contains('open')) { toggle(false); m.focus(); } });
+  document.addEventListener('keydown', function (e) {
+    var o = document.querySelector('.drop.open'); if (e.key !== 'Escape' || !o) return;
+    var inside = o.contains(document.activeElement); show(null); if (inside) o.querySelector('.chev').focus();
+  });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     if (a.href.indexOf('wa.me/') > -1) track('whatsapp_click'); else if (a.href.indexOf('calendly.com/') > -1) track('book_call_click');
   });
 
-  /* Drop-down menus: hover with a mouse, or press the arrow button by touch or keyboard */
-  var drops = [].slice.call(document.querySelectorAll('.drop')), wait, wide = window.matchMedia('(min-width:1181px)');
+  /* Drop-down menus: hover with a mouse, tap by touch, or press the arrow button by keyboard */
+  var drops = [].slice.call(document.querySelectorAll('.drop')), wait;
   function show(d) { clearTimeout(wait); drops.forEach(function (x) { var on = x === d; x.classList.toggle('open', on); x.querySelector('.chev').setAttribute('aria-expanded', on); }); }
   drops.forEach(function (d) {
     var p = d.querySelector('.panel'), b = d.querySelector('.chev'), hovered = 0;
-    d.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'mouse' || !wide.matches) return; clearTimeout(wait); wait = setTimeout(function () { hovered = Date.now(); show(d); }, 110); });
-    d.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'mouse' || !wide.matches) return; clearTimeout(wait); wait = setTimeout(function () { show(null); }, 220); });
+    d.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'mouse') return; clearTimeout(wait); wait = setTimeout(function () { hovered = Date.now(); show(d); }, 110); });
+    d.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'mouse') return; clearTimeout(wait); wait = setTimeout(function () { show(null); }, 220); });
     b.addEventListener('click', function () { if (d.classList.contains('open') && Date.now() - hovered < 500) return; show(d.classList.contains('open') ? null : d); });
-    d.addEventListener('focusout', function (e) { if (wide.matches && e.relatedTarget && !d.contains(e.relatedTarget) && d.classList.contains('open')) show(null); });
+    /* On touch screens the first tap opens the menu; its last link opens the page */
+    var touch = false, t = d.querySelector('.top');
+    t.addEventListener('pointerdown', function (e) { touch = e.pointerType !== 'mouse'; });
+    t.addEventListener('click', function (e) { if (touch) { e.preventDefault(); touch = false; show(d.classList.contains('open') ? null : d); } });
+    d.addEventListener('focusout', function (e) { if (e.relatedTarget && !d.contains(e.relatedTarget) && d.classList.contains('open')) show(null); });
     p.querySelectorAll('a').forEach(function (a) {
       ['pointerenter', 'focus'].forEach(function (n) { a.addEventListener(n, function () { p.dataset.hi = a.dataset.k; }); });
       ['pointerleave', 'blur'].forEach(function (n) { a.addEventListener(n, function () { delete p.dataset.hi; }); });
-      a.addEventListener('click', function () { show(null); if (nav.classList.contains('open')) toggle(false); });
+      a.addEventListener('click', function () { show(null); });
     });
   });
-  document.addEventListener('pointerdown', function (e) { if (wide.matches && !e.target.closest('.drop')) show(null); });
+  document.addEventListener('pointerdown', function (e) { if (!e.target.closest('.drop')) show(null); });
+
+  /* Wavy lines: they ripple around the cursor and settle when it stops */
+  var calm = window.matchMedia('(prefers-reduced-motion:reduce)');
+  document.querySelectorAll('.hero,.me,.contact,.cta').forEach(function (s) {
+    var c = document.createElement('canvas'), x = c.getContext('2d'), w = 0, h = 0, power = 0, phase = 0, running = false, last = 0;
+    var mx = 0, my = 0, tx = 0, ty = 0, inside = false, rgb = s.classList.contains('cobalt') ? '255,255,255' : '0,48,231';
+    if (!x) return;
+    s.classList.add('wavy'); c.setAttribute('aria-hidden', 'true'); s.insertBefore(c, s.firstChild);
+    function draw() {
+      x.clearRect(0, 0, w, h);
+      var g = x.createRadialGradient(mx, my, 0, mx, my, 300);
+      g.addColorStop(0, 'rgba(' + rgb + ',' + (.09 + .34 * power) + ')'); g.addColorStop(1, 'rgba(' + rgb + ',.09)');
+      x.strokeStyle = g; x.lineWidth = 1.5; x.beginPath();
+      for (var y = -20, n = 0; y < h + 30; y += 24, n++) {
+        for (var i = -10; i <= w + 10; i += 10) {
+          var dx = i - mx, dy = y - my, d = dx * dx + dy * dy, v = y + 7 * Math.sin(i * .009 + n * .45 + phase * .35);
+          if (power > .004 && d < 160000) v += power * Math.exp(-d / 34000) * 30 * Math.sin(Math.sqrt(d) * .04 - phase * 2.4);
+          i < 0 ? x.moveTo(i, v) : x.lineTo(i, v);
+        }
+      }
+      x.stroke();
+    }
+    function frame(now) {
+      var dt = Math.min(.05, (now - last) / 1000 || .016); last = now;
+      mx += (tx - mx) * Math.min(1, dt * 9); my += (ty - my) * Math.min(1, dt * 9);
+      phase += dt * 3.2 * Math.min(1, power * 1.6); power *= Math.exp(-dt * 1.5); draw();
+      if (power > .004) requestAnimationFrame(frame); else { running = false; power = 0; }
+    }
+    s.addEventListener('pointermove', function (e) {
+      if (calm.matches) return;
+      var b = s.getBoundingClientRect(); tx = e.clientX - b.left; ty = e.clientY - b.top;
+      if (!inside) { inside = true; if (power < .1) { mx = tx; my = ty; } }
+      power = Math.min(1, power + .02 + Math.hypot(e.movementX || 0, e.movementY || 0) * .006);
+      if (!running) { running = true; last = performance.now(); requestAnimationFrame(frame); }
+    }, { passive: true });
+    s.addEventListener('pointerleave', function () { inside = false; });
+    new ResizeObserver(function () {
+      var r = Math.min(2, window.devicePixelRatio || 1); w = s.clientWidth; h = s.clientHeight;
+      c.width = Math.round(w * r); c.height = Math.round(h * r); x.setTransform(r, 0, 0, r, 0, 0); draw();
+    }).observe(s);
+  });
 
   /* AI automation page: example workflows */
   var job = document.getElementById('job');

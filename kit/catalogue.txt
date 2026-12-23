@@ -15,8 +15,8 @@ Alt — Gemini
 ### Gemini
 Type — AI assistant
 Url — https://gemini.google.com
-Use — Draft, plan and create reusable Gems.
-Steps — Sign in with an eligible Google account. Try the sample prompt in a chat, then save the instructions as a Gem on desktop.
+Use — Draft, plan and create reusable skills.
+Steps — Sign in with an eligible Google account. Try the sample prompt in a chat, then save the instructions as a skill on the web.
 Limit — Model limits vary. App access is optional.
 Alt — ChatGPT
 

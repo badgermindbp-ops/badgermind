@@ -100,7 +100,11 @@
     var old = function () { var x = document.createElement('textarea'); x.value = t; x.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(x); x.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (er) {} x.remove(); b.focus(); flash(b, ok ? 'Copied' : 'Select and copy'); };
     if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { flash(b, 'Copied'); }, old); else old();
   }
-  document.addEventListener('click', function (ev) { var b = ev.target.closest('[data-file]'); if (b && files[b.dataset.file]) copy(b, files[b.dataset.file]); });
+  document.addEventListener('click', function (ev) { var b = ev.target.closest('[data-file]'); if (!b || !files[b.dataset.file]) return;
+    var t = files[b.dataset.file];
+    if (b.dataset.file === 'instructions' && at === 6) t += '\n\nWhat you already know about me: I am ' + an(A.role.name) + '. My first task is ' + low(skills()[A.task].name) + '. It takes about ' + TIME[A.time] + ' a day, and ' + HARD[A.hard].s + '.' + (A.detail ? ' About my work: ' + A.detail.replace(/[.\s]+$/, '') + '.' : '') + ' ' + LANG[A.lang] + ' Do not ask me these again. Start from here.';
+    copy(b, t);
+  });
   $('stage').addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b) return; var d = b.dataset;
     if (d.c) copy(b, texts[d.c]);

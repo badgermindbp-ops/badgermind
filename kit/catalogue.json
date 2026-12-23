@@ -1065,8 +1065,8 @@
       "name": "Gemini",
       "type": "AI assistant",
       "url": "https://gemini.google.com",
-      "use": "Draft, plan and create reusable Gems.",
-      "steps": "Sign in with an eligible Google account. Try the sample prompt in a chat, then save the instructions as a Gem on desktop.",
+      "use": "Draft, plan and create reusable skills.",
+      "steps": "Sign in with an eligible Google account. Try the sample prompt in a chat, then save the instructions as a skill on the web.",
       "limit": "Model limits vary. App access is optional.",
       "alt": "ChatGPT"
     },

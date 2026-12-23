@@ -64,7 +64,7 @@
   }
   function roles() {
     var q = $('a-role').value.trim(), t = ' ' + q.toLowerCase();
-    var rank = function (p) { return (' ' + p.name.toLowerCase()).indexOf(t) > -1 ? 0 : (' ' + p.keys.toLowerCase()).indexOf(t) > -1 ? 1 : (p.name + p.keys).toLowerCase().indexOf(q.toLowerCase()) > -1 ? 2 : 9; };
+    var rank = function (p) { return (' ' + p.name + ' ' + p.keys + ' ').toLowerCase().indexOf(t + ' ') > -1 && (' ' + p.name.toLowerCase()).indexOf(t) < 0 ? .5 : (' ' + p.name.toLowerCase()).indexOf(t) > -1 ? 0 : (' ' + p.keys.toLowerCase()).indexOf(t) > -1 ? 1 : (p.name + p.keys).toLowerCase().indexOf(q.toLowerCase()) > -1 ? 2 : 9; };
     var l = q ? D.jobs.map(function (p, i) { return [rank(p), i, p]; }).filter(function (x) { return x[0] < 9; }).sort(function (x, y) { return x[0] - y[0] || x[1] - y[1]; }).map(function (x) { return x[2]; }) : COMMON.map(function (n) { return D.jobs.filter(function (p) { return p.name === n; })[0]; });
     var own = q && !l.some(function (p) { return p.name.toLowerCase() === q.toLowerCase(); });
     $('roles').innerHTML = '<div class="opts">' + l.slice(0, 8).map(function (p) { return '<button type="button" class="opt" data-r="' + p.id + '">' + e(p.name) + '</button>'; }).join('') + (own ? '<button type="button" class="opt own" data-own="1">Use “' + e(q) + '”</button>' : '') + '</div>' + (q ? '' : '<details class="other"><summary>See all ' + D.jobs.length + ' jobs</summary><div class="chips all">' + D.jobs.slice().sort(function (a, b) { return a.name < b.name ? -1 : 1; }).map(function (p) { return '<button type="button" class="chip" data-r="' + p.id + '">' + e(p.name) + '</button>'; }).join('') + '</div></details>');

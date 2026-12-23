@@ -134,3 +134,5 @@ ol.week{margin:16px 0 0;padding-left:1.4em;display:grid;gap:10px}ol.week li::mar
 @media(max-width:860px){footer .in{gap:32px}.show svg{width:240px}.beastly img{width:300px}.cmp .hd{display:none}.cmp>div{grid-template-columns:minmax(0,1fr);gap:8px}.cmp span::before{content:attr(data-l)": ";font-weight:600;color:#C4CFF5}.signs li,.dot.big{font-size:18px}}
 @media(max-width:560px){.fcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.show *{animation:none!important}}
+/* Keep the toolkit questions inside the screen at every width */
+.stage{box-sizing:border-box;max-width:none}.stage>*{max-width:680px}

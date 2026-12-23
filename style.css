@@ -31,8 +31,8 @@ footer strong{display:block;font:600 19px/1.4 var(--head);max-width:15em;margin-
 .hero{padding:clamp(56px,7vw,96px) 0}.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}.hero .copy{display:grid;gap:26px}
 .cta .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}.cta h2{max-width:14em}
 /* home */
-.home{padding:0;overflow:hidden}.home .in{align-items:stretch;gap:24px}.home .copy{align-content:center;padding:64px 0}.beast{position:relative;align-self:end;margin-top:48px;isolation:isolate}.beast .arch{width:102%;height:calc(100% + 100px)}
-.beast img{width:118%;max-width:none;height:auto;margin-left:-9%}.beast .smile{position:absolute;left:0;bottom:0;visibility:hidden}.home:has(.btn:hover,.btn:focus-visible) .smile,.beast:hover .smile{visibility:visible}.home:has(.btn:hover,.btn:focus-visible) .beast img:first-child,.beast:hover img:first-child{visibility:hidden}
+.home{padding:0;overflow:hidden}.home .in{align-items:stretch;gap:24px}.home .copy{align-content:center;padding:64px 0}.beast{position:relative;align-self:end;margin-top:48px;isolation:isolate}
+.beast img{width:128%;max-width:none;height:auto;margin-left:-14%}.beast .smile{position:absolute;left:0;bottom:0;visibility:hidden}.home:has(.btn:hover,.btn:focus-visible) .smile,.beast:hover .smile{visibility:visible}.home:has(.btn:hover,.btn:focus-visible) .beast img:first-child,.beast:hover img:first-child{visibility:hidden}
 .bands a{display:block;text-decoration:none;color:#fff;border-top:1px solid #6F8DFF;transition:background .2s}.bands a:first-child{border:0}.bands a:hover{background:#fff;color:var(--ink)}.bands .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) 130px;gap:32px;align-items:center;padding:40px 0}.bands h2{font-size:clamp(23px,2.4vw,32px)}.bands p{font-size:18px}.bands b{justify-self:end;font-weight:600;border-bottom:2px solid}
 .ask{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}.ask ul{list-style:none;margin:0;padding:0}.ask li a{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:20px;align-items:center;padding:22px 0;border-top:2px solid var(--ink);text-decoration:none;font-size:20px;line-height:1.35}.ask li:last-child a{border-bottom:2px solid var(--ink)}
 .ask li a:hover{background:var(--mist)}.tag{justify-self:end;padding:5px 12px;border-radius:8px;background:#DCE7FF;color:var(--ink);font-size:15px;font-weight:600;white-space:nowrap}
@@ -96,6 +96,8 @@ ol.week{margin:16px 0 0;padding-left:1.4em;display:grid;gap:10px}ol.week li::mar
 @media(max-width:760px){.lg{display:none}.sm{display:inline}.site nav{overflow-x:auto;width:calc(100% + 40px);margin:0 -20px;padding:0 14px 0 20px;font-size:15px}.site .drop,.site .top{flex:none}.chev{width:24px}.panel{grid-template-columns:220px minmax(0,1fr)}.vis svg{width:170px}}
 @media(max-width:560px){.panel{grid-template-columns:minmax(0,1fr)}.vis{min-height:150px}.vis svg{width:140px;padding:10px 0}.panel ul{padding:10px}.site nav{padding:0 12px 0 16px;font-size:14px;letter-spacing:-.01em}.chev{width:16px}.chev svg{width:12px;height:12px}}
 /* Wavy lines that follow the cursor */
+@media(min-width:861px){.home>canvas{-webkit-mask-image:linear-gradient(90deg,#000 42%,transparent 58%);mask-image:linear-gradient(90deg,#000 42%,transparent 58%)}}@media(max-width:860px){.home>canvas{-webkit-mask-image:linear-gradient(#000 35%,transparent 50%);mask-image:linear-gradient(#000 35%,transparent 50%)}}
 .home .btn.line,.me .btn.line{background:#fff}.home .btn.line:hover,.me .btn.line:hover{background:var(--mist)}
 .wavy{position:relative;isolation:isolate}.wavy>canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.site *{animation:none!important}}
+@media(max-width:860px){.beast{margin-top:-28px}}

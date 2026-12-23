@@ -15,5 +15,5 @@ Website for Badgermind Business Consulting and AI Automation (badgermind.in). Pl
 
 - Colours are at the top of `style.css`.
 - Logo: `logo.webp` (header), `logo-white.webp` (footer), `favicon.png`.
-- To update the toolkit, replace `kit/catalogue.json` and `kit/catalogue.txt`.
+- To update the toolkit, edit `kit/toolkit.json` (questions, prompts, tools, skills, connectors). Skill downloads are in `kit/skills/`, each with its licence and source. `kit/catalogue.txt` is for the AI guide page.
 - The lead form emails enquiries through FormSubmit, on badgermind.in only.

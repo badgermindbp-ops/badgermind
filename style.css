@@ -136,3 +136,10 @@ ol.week{margin:16px 0 0;padding-left:1.4em;display:grid;gap:10px}ol.week li::mar
 @media(prefers-reduced-motion:reduce){.show *{animation:none!important}}
 /* Keep the toolkit questions inside the screen at every width */
 .stage{box-sizing:border-box;max-width:none}.stage>*{max-width:680px}
+
+.opts.one{grid-template-columns:minmax(0,1fr)}.other{margin-top:14px;border:0}.other summary{min-height:44px}.ask-o{margin-top:8px}.chips.all{padding-top:8px}.chip{min-height:44px;padding:8px 14px;border:2px solid #BFCDF7;border-radius:10px;background:#fff;font:inherit;font-size:16px;font-weight:500;cursor:pointer}.chip:hover{background:var(--mist);border-color:var(--cobalt)}.ask2 .chips span{padding:12px 16px;font-size:16px}
+.heard{list-style:none;margin:0;padding:0;display:grid;gap:14px}.heard li{padding-left:18px;border-left:4px solid var(--marigold)}.heard b{display:block}.heard span{color:var(--soft)}
+.jump{display:flex;flex-wrap:wrap;gap:4px 22px}.jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--cobalt)}.res section{scroll-margin-top:96px}
+.rows{list-style:none;margin:0;padding:0}.rows li{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0;border-top:1px solid var(--line)}.rows li:first-child{border-top:0}.rows li>div{min-width:0}.rows h4,.mine h4,.res .sub{margin:0 0 4px;font-size:18px;font-weight:600}.rows em{margin-left:6px;padding:2px 8px;border-radius:6px;background:var(--marigold);color:var(--ink);font-size:14px;font-style:normal;white-space:nowrap}.rows p,.mine p{margin:0}.rows .meta{margin-top:4px;color:var(--soft);font-size:15px}.rows .copy-b{display:inline-flex;align-items:center;margin:0;color:var(--ink);text-decoration:none}
+.mine{display:grid;gap:14px;padding:20px 22px;border-radius:16px;background:var(--mist)}.res .sub{margin-top:14px}.how{margin:6px 0 12px;padding-left:22px}.how li{margin:6px 0}.swap{border:0;margin:0;padding:0}.swap legend{padding:0;margin-bottom:10px;font-weight:600}
+@media(max-width:560px){.rows li{align-items:flex-start;gap:14px}.rows .copy-b{padding:0 12px}}

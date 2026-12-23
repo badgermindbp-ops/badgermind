@@ -7,11 +7,28 @@
   var m = document.querySelector('.menu'), nav = document.getElementById('nav');
   function toggle(open) { nav.classList.toggle('open', open); m.setAttribute('aria-expanded', open); m.textContent = open ? 'Close' : 'Menu'; }
   m.addEventListener('click', function () { toggle(!nav.classList.contains('open')); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { toggle(false); m.focus(); } });
+  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; var o = document.querySelector('.drop.open'); if (o) { var inside = o.contains(document.activeElement); show(null); if (inside) o.querySelector('.chev').focus(); } else if (nav.classList.contains('open')) { toggle(false); m.focus(); } });
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
     if (a.href.indexOf('wa.me/') > -1) track('whatsapp_click'); else if (a.href.indexOf('calendly.com/') > -1) track('book_call_click');
   });
+
+  /* Drop-down menus: hover with a mouse, or press the arrow button by touch or keyboard */
+  var drops = [].slice.call(document.querySelectorAll('.drop')), wait, wide = window.matchMedia('(min-width:1181px)');
+  function show(d) { clearTimeout(wait); drops.forEach(function (x) { var on = x === d; x.classList.toggle('open', on); x.querySelector('.chev').setAttribute('aria-expanded', on); }); }
+  drops.forEach(function (d) {
+    var p = d.querySelector('.panel'), b = d.querySelector('.chev'), hovered = 0;
+    d.addEventListener('pointerenter', function (e) { if (e.pointerType !== 'mouse' || !wide.matches) return; clearTimeout(wait); wait = setTimeout(function () { hovered = Date.now(); show(d); }, 110); });
+    d.addEventListener('pointerleave', function (e) { if (e.pointerType !== 'mouse' || !wide.matches) return; clearTimeout(wait); wait = setTimeout(function () { show(null); }, 220); });
+    b.addEventListener('click', function () { if (d.classList.contains('open') && Date.now() - hovered < 500) return; show(d.classList.contains('open') ? null : d); });
+    d.addEventListener('focusout', function (e) { if (wide.matches && e.relatedTarget && !d.contains(e.relatedTarget) && d.classList.contains('open')) show(null); });
+    p.querySelectorAll('a').forEach(function (a) {
+      ['pointerenter', 'focus'].forEach(function (n) { a.addEventListener(n, function () { p.dataset.hi = a.dataset.k; }); });
+      ['pointerleave', 'blur'].forEach(function (n) { a.addEventListener(n, function () { delete p.dataset.hi; }); });
+      a.addEventListener('click', function () { show(null); if (nav.classList.contains('open')) toggle(false); });
+    });
+  });
+  document.addEventListener('pointerdown', function (e) { if (wide.matches && !e.target.closest('.drop')) show(null); });
 
   /* AI automation page: example workflows */
   var job = document.getElementById('job');

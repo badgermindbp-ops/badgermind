@@ -17,3 +17,4 @@ Website for Badgermind Business Consulting and AI Automation (badgermind.in). Pl
 - Logo: `logo.webp` (header), `logo-white.webp` (footer), `favicon.png`.
 - To update the toolkit, edit `kit/toolkit.json` (questions, prompts, tools, skills, connectors). Skill downloads are in `kit/skills/`, each with its licence and source. `kit/catalogue.txt` is for the AI guide page.
 - The lead form emails enquiries through FormSubmit, on badgermind.in only.
+- Links have no .html: GitHub Pages opens `toolkit.html` at `/toolkit`. Keep the .html on the file names.

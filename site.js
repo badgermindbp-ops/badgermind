@@ -1,6 +1,8 @@
 (function () {
   'use strict';
   var LIVE = /^(www\.)?badgermind\.in$/.test(location.hostname);
+  /* Old links ending in .html still open; this tidies the address bar */
+  if (LIVE && /\.html$/.test(location.pathname)) history.replaceState(history.state, '', location.pathname.replace(/(index)?\.html$/, '') + location.search + location.hash);
   var TO = 'badgermindbusinesspartner@gmail.com';
   function track(n, p) { if (window.gtag) gtag('event', n, p || {}); }
 

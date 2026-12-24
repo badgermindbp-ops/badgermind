@@ -98,6 +98,8 @@
     var want = { consulting: 'Business consulting', automation: 'AI automation', learn: 'AI with Badgermind', toolkit: 'AI toolkit' }[location.hash.slice(1)];
     if (want) f.elements.Service.value = want;
     var msg = document.getElementById('msg'), btn = f.querySelector('button');
+    /* Connect to the email service early, so sending starts faster */
+    if (LIVE) f.addEventListener('focusin', function () { var l = document.createElement('link'); l.rel = 'preconnect'; l.href = 'https://formsubmit.co'; l.crossOrigin = ''; document.head.appendChild(l); }, { once: true });
     f.addEventListener('submit', function (e) {
       e.preventDefault(); msg.textContent = '';
       var bad = [].filter.call(f.elements, function (x) { var b = x.willValidate && !x.checkValidity(); x.classList.toggle('bad', !!b); return b; });
@@ -105,18 +107,26 @@
       if (f.elements._honey.value) return;
       var d = { _subject: 'New Badgermind enquiry: ' + f.elements.Name.value, _template: 'table' };
       new FormData(f).forEach(function (v, k) { d[k] = String(v).trim(); });
-      var done = function () {
-        track('generate_lead', { lead_type: d.Service });
-        f.innerHTML = '<div class="done" tabindex="-1"><h2>Thank you</h2><p class="lede"></p></div>';
-        f.querySelector('p').textContent = LIVE ? 'Your enquiry is with us. We will contact you by ' + d['Contact by'] + '.' : 'This is a preview, so nothing was sent. On badgermind.in this form emails the enquiry to you.';
-        f.querySelector('.done').focus();
-      };
-      if (!LIVE) return done();
-      btn.disabled = true; btn.textContent = 'Sending…';
-      fetch('https://formsubmit.co/ajax/' + TO, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d) })
+      var card = f.nextElementSibling, by = d['Contact by'];
+      if (!card || !card.classList.contains('sent')) { card = document.createElement('div'); card.className = 'card sent'; card.tabIndex = -1; f.after(card); }
+      card.innerHTML = '<h2></h2><p class="lede"></p><p class="note" role="status"></p>';
+      card.querySelector('h2').textContent = 'Thank you, ' + d.Name.split(' ')[0];
+      card.querySelector('.lede').textContent = LIVE ? 'Your enquiry is on its way. We will contact you by ' + by + '.' : 'This is a preview, so nothing was sent. On badgermind.in this form emails the enquiry to you.';
+      f.hidden = true; card.hidden = false; card.focus({ preventScroll: true });
+      if (card.getBoundingClientRect().top < 0) card.scrollIntoView({ block: 'center' });
+      if (!LIVE) return;
+      /* The email service can take many seconds, so it works in the background.
+         keepalive lets it finish even if the visitor leaves the page. */
+      var note = card.querySelector('.note'), wa = 'https://wa.me/918056327917?text=' + encodeURIComponent('Hi Badgermind, I am ' + d.Name + ' from ' + d.Business + '. I need help with: ' + d.Service + '. ' + d.Need);
+      note.textContent = 'Sending…';
+      var slow = setTimeout(function () { note.innerHTML = 'Still sending. You can keep browsing, or <a target="_blank" rel="noopener">message us on WhatsApp</a>.'; note.querySelector('a').href = wa; }, 15000);
+      var body = JSON.stringify(d);
+      fetch('https://formsubmit.co/ajax/' + TO, { method: 'POST', keepalive: body.length < 15000, headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: body })
         .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw 0; }); })
-        .then(done)
-        .catch(function () { btn.disabled = false; btn.textContent = 'Send enquiry'; msg.innerHTML = 'The enquiry was not sent. Try again, or <a href="https://wa.me/918056327917">message us on WhatsApp</a>.'; });
+        .then(function () { clearTimeout(slow); note.textContent = 'Sent. We have your enquiry.'; track('generate_lead', { lead_type: d.Service }); }, function () {
+          clearTimeout(slow); card.hidden = true; f.hidden = false;
+          msg.innerHTML = 'The enquiry was not sent. Your details are still here. Try again, or <a target="_blank" rel="noopener">send them on WhatsApp</a>.'; msg.querySelector('a').href = wa; btn.focus();
+        });
     });
   }
 })();
